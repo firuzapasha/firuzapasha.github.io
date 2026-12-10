@@ -438,7 +438,8 @@ body.cursor-hide .cursor{opacity:0}
 .exp div:nth-child(3) u::after{transition-delay:.5s}.exp div:nth-child(3) em{transition-delay:1.7s}
 .exp div:nth-child(4) u::after{transition-delay:.75s}.exp div:nth-child(4) em{transition-delay:1.95s}
 .exp div:nth-child(1) em{transition-delay:1.2s}
-.tml{position:relative;height:104px;border-radius:14px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);padding:10px 14px;display:flex;flex-direction:column;gap:7px;overflow:hidden}
+.vis:not([data-s="2"]) .tml{height:0;padding-top:0;padding-bottom:0;margin-top:-12px;opacity:0}
+.tml{transition:height .6s var(--ease),padding .6s var(--ease),margin .6s var(--ease),opacity .4s;position:relative;height:104px;border-radius:14px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);padding:10px 14px;display:flex;flex-direction:column;gap:7px;overflow:hidden}
 .tml-top{display:flex;align-items:center;gap:14px;font-size:12px;font-weight:600;font-variant-numeric:tabular-nums}
 .tml-top .rul{flex:1;height:8px;background:repeating-linear-gradient(90deg,var(--line-2) 0 1px,transparent 1px 10%)}
 .trk{display:grid;grid-template-columns:58px 1fr;align-items:center;gap:8px;font-size:11.5px;color:var(--muted);height:16px}
