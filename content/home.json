@@ -252,7 +252,8 @@
       "text": {
         "en": "Brief, brand guidelines, audience. I ask questions until the goal is clear to both of us.",
         "de": "Briefing, Brand Guidelines, Zielgruppe. Ich frage nach, bis das Ziel für uns beide klar ist."
-      }
+      },
+      "file": "moodboard.psd"
     },
     {
       "title": {
@@ -262,7 +263,8 @@
       "text": {
         "en": "Moodboards and first concepts, so we agree on the direction before the details.",
         "de": "Moodboards und erste Konzepte – damit die Richtung stimmt, bevor es ins Detail geht."
-      }
+      },
+      "file": "logo_sketches.ai"
     },
     {
       "title": {
@@ -272,7 +274,8 @@
       "text": {
         "en": "Layouts, 3D and motion, refined by hand until every frame is on-brand.",
         "de": "Layouts, 3D und Motion – von Hand verfeinert, bis jedes Frame zur Marke passt."
-      }
+      },
+      "file": "brand_motion.aep"
     },
     {
       "title": {
@@ -282,7 +285,8 @@
       "text": {
         "en": "Every format and size you need, organised and ready for print, web and social.",
         "de": "Alle Formate und Größen, sauber organisiert und bereit für Print, Web und Social."
-      }
+      },
+      "file": "final_exports.zip"
     }
   ]
 }

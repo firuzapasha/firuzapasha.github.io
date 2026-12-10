@@ -400,6 +400,7 @@ body.cursor-hide .cursor{opacity:0}
 .vis-top{display:flex;align-items:center;gap:14px;height:30px;padding:0 6px;font-size:13px;color:var(--muted)}
 .dots3{display:flex;gap:6px}.dots3 i{width:11px;height:11px;border-radius:50%;background:var(--paper-2)}
 .dots3 i:first-child{background:var(--accent)}
+.vis-top #visFile{transition:opacity .3s}
 .vis-chip{margin-left:auto;padding:5px 12px;border-radius:99px;background:var(--ink);color:var(--paper);font-weight:500;font-size:12.5px;white-space:nowrap;max-width:50%;overflow:hidden;text-overflow:ellipsis}
 .stage{flex:1;position:relative;border-radius:16px;background:var(--paper);overflow:hidden;box-shadow:inset 0 0 0 1px var(--line);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;background-position:center}
 .st{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transition:opacity .5s}
@@ -840,7 +841,7 @@ body.r-work #view-work,body.r-project #view-project{display:block}
         <div class="steps" id="steps"></div>
         <div class="vis-wrap">
           <div class="vis" id="vis" data-s="0" aria-hidden="true">
-            <div class="vis-top"><span class="dots3"><i></i><i></i><i></i></span><span>new_project.aep</span><span class="vis-chip" id="visChip"></span></div>
+            <div class="vis-top"><span class="dots3"><i></i><i></i><i></i></span><span id="visFile">moodboard.psd</span><span class="vis-chip" id="visChip"></span></div>
             <div class="stage">
               <div class="st st0">
                 <div class="mood"><i style="--c:#FF4D2E"></i><i style="--c:#141414"></i><i style="--c:#E6DED0">Aa</i><i style="--c:#D9D3F5"></i><i style="--c:#F2E3A7"></i><i style="--c:#CBD5C0"></i></div>
@@ -1159,7 +1160,7 @@ function renderLang(){
   split($('g3h'), tr(H.gallery_heading));
   $('procLabel').textContent = tr(H.process_label); split($('procHeading'), tr(H.process_heading));
   const pr = Array.isArray(H.process) ? H.process : [];
-  $('steps').innerHTML = pr.map((s,i)=>`<div class="step${i===curStep?' on':''}" data-i="${i}"><span class="sn">${String(i+1).padStart(2,'0')}</span><h3>${rich(tr(s.title))}</h3><p>${rich(tr(s.text))}</p></div>`).join('');
+  $('steps').innerHTML = pr.map((s,i)=>`<div class="step${i===curStep?' on':''}" data-i="${i}" data-file="${esc((s.file||'').trim())}"><span class="sn">${String(i+1).padStart(2,'0')}</span><h3>${rich(tr(s.title))}</h3><p>${rich(tr(s.text))}</p></div>`).join('');
   $('process').style.display = pr.length ? '' : 'none';
   $('navProcess').style.display = $('mmProcess').style.display = pr.length ? '' : 'none';
   STEPS = [...$('steps').children]; setStep(Math.min(curStep, Math.max(0,pr.length-1)), true);
@@ -1238,12 +1239,14 @@ function buildGallery(){
 
 /* ================= PROCESS ================= */
 let STEPS = [], curStep = 0, procAuto = null;
+const VIS_FILES = ["moodboard.psd", "logo_sketches.ai", "brand_motion.aep", "final_exports.zip"];
 const vis = $('vis');
 function setStep(i, force){
   if(i===curStep && !force) return; curStep = i;
   STEPS.forEach((s,j)=>s.classList.toggle('on', j===i));
   vis.dataset.s = i % 4;
   const s = STEPS[i]; $('visChip').textContent = s ? (String(i+1).padStart(2,'0')+' · '+s.querySelector('h3').textContent) : '';
+  const vf = $('visFile'), fn = s ? (s.dataset.file || VIS_FILES[i%4]) : ''; if(vf.textContent!==fn){ vf.style.opacity=0; setTimeout(()=>{ vf.textContent=fn; vf.style.opacity=1 },200) }
 }
 
 /* ================= PROJECT PAGE ================= */

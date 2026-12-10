@@ -983,8 +983,8 @@ function viewHome(){
     panel('Process', 'How you work — the steps next to the animated window. Delete all steps to hide this part.', [
       h('div',{class:'row2'}, F(bi('process_label','Small label'), H), h('div')),
       F(bi('process_heading','Heading',{type:'textarea', rows:2, hint:STAR}), H),
-      F({key:'process', label:'Steps', type:'list', one:'step', summary: s=>tr(s.title).replace(/\*/g,'')||'New step', make:()=>({title:{en:'',de:''}, text:{en:'',de:''}}),
-        fields:[ bi('title','Title',{hint:STAR}), bi('text','Description',{type:'textarea', rows:2}) ]}, H),
+      F({key:'process', label:'Steps', type:'list', one:'step', summary: s=>tr(s.title).replace(/\*/g,'')||'New step', make:()=>({title:{en:'',de:''}, text:{en:'',de:''}, file:''}),
+        fields:[ bi('title','Title',{hint:STAR}), bi('text','Description',{type:'textarea', rows:2}), {key:'file', label:'File name shown in the window', ph:'e.g. logo_sketches.ai', hint:'Leave empty for the standard one.'} ]}, H),
     ]),
     panel('Contact section', 'The dark area at the bottom', [ h('div',{class:'row2'}, F(bi('contact_label','Small label'), H), h('div')), F(bi('contact_heading','Big heading',{type:'textarea', rows:3, hint:STAR}), H) ]),
   ];
