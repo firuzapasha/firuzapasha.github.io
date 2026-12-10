@@ -110,6 +110,16 @@
       "text": {
         "en": "Logos, brand guidelines and visual systems that stay consistent across every touchpoint.",
         "de": "Logos, Brand Guidelines und visuelle Systeme, die an jedem Touchpoint konsistent bleiben."
+      },
+      "tags": {
+        "en": [
+          "Logos",
+          "Guidelines"
+        ],
+        "de": [
+          "Logos",
+          "Guidelines"
+        ]
       }
     },
     {
@@ -120,6 +130,16 @@
       "text": {
         "en": "Campaign visuals and ad creatives built to brand guidelines and adapted for each audience.",
         "de": "Kampagnen-Visuals und Ad-Creatives nach Brand Guidelines – passend für jede Zielgruppe."
+      },
+      "tags": {
+        "en": [
+          "Campaigns",
+          "Ads"
+        ],
+        "de": [
+          "Kampagnen",
+          "Ads"
+        ]
       }
     },
     {
@@ -130,6 +150,16 @@
       "text": {
         "en": "3D posts, 2D animation and video presentations in Blender, After Effects and Premiere.",
         "de": "3D-Posts, 2D-Animationen und Videopräsentationen mit Blender, After Effects und Premiere."
+      },
+      "tags": {
+        "en": [
+          "Blender",
+          "After Effects"
+        ],
+        "de": [
+          "Blender",
+          "After Effects"
+        ]
       }
     },
     {
@@ -140,6 +170,16 @@
       "text": {
         "en": "Brochures, posters, cards and in-branch materials, ready for production.",
         "de": "Broschüren, Plakate, Karten und Materialien für Filialen – druckfertig."
+      },
+      "tags": {
+        "en": [
+          "Brochures",
+          "Posters"
+        ],
+        "de": [
+          "Broschüren",
+          "Plakate"
+        ]
       }
     },
     {
@@ -150,6 +190,16 @@
       "text": {
         "en": "Faster concepts and visuals with Firefly, Midjourney and Runway — always refined by hand.",
         "de": "Schnellere Konzepte und Visuals mit Firefly, Midjourney und Runway – immer von Hand verfeinert."
+      },
+      "tags": {
+        "en": [
+          "Firefly",
+          "Midjourney"
+        ],
+        "de": [
+          "Firefly",
+          "Midjourney"
+        ]
       }
     }
   ],
@@ -160,5 +210,64 @@
   "contact_heading": {
     "en": "Let's make\nsomething *that*\n*moves.*",
     "de": "Lass uns\ngemeinsam\netwas *bewegen.*"
-  }
+  },
+  "clients_label": {
+    "en": "Brands I've worked with",
+    "de": "Marken, für die ich gearbeitet habe"
+  },
+  "clients": [],
+  "gallery_heading": {
+    "en": "Every project,\nits own *motion.*",
+    "de": "Jedes Projekt,\nseine eigene *Bewegung.*"
+  },
+  "process_label": {
+    "en": "Process",
+    "de": "Prozess"
+  },
+  "process_heading": {
+    "en": "How I *work*",
+    "de": "So *arbeite* ich"
+  },
+  "process": [
+    {
+      "title": {
+        "en": "Listen",
+        "de": "Zuhören"
+      },
+      "text": {
+        "en": "Brief, brand guidelines, audience. I ask questions until the goal is clear to both of us.",
+        "de": "Briefing, Brand Guidelines, Zielgruppe. Ich frage nach, bis das Ziel für uns beide klar ist."
+      }
+    },
+    {
+      "title": {
+        "en": "Sketch",
+        "de": "Skizzieren"
+      },
+      "text": {
+        "en": "Moodboards and first concepts, so we agree on the direction before the details.",
+        "de": "Moodboards und erste Konzepte – damit die Richtung stimmt, bevor es ins Detail geht."
+      }
+    },
+    {
+      "title": {
+        "en": "Design & *animate*",
+        "de": "Gestalten & *animieren*"
+      },
+      "text": {
+        "en": "Layouts, 3D and motion, refined by hand until every frame is on-brand.",
+        "de": "Layouts, 3D und Motion – von Hand verfeinert, bis jedes Frame zur Marke passt."
+      }
+    },
+    {
+      "title": {
+        "en": "Deliver",
+        "de": "Liefern"
+      },
+      "text": {
+        "en": "Every format and size you need, organised and ready for print, web and social.",
+        "de": "Alle Formate und Größen, sauber organisiert und bereit für Print, Web und Social."
+      }
+    }
+  ]
 }

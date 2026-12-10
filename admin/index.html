@@ -773,7 +773,7 @@ function F(def, obj){
       });
       list.append(h('button',{type:'button', class:'btn btn-line btn-sm add-row', onclick:()=>{ const n = def.make(); arr.push(n); OPEN.add(n); paint(); changed(); }}, ic('plus'), 'Add '+(def.one||'item')));
     };
-    paint(); wrap.append(label(def.label), def.hint ? h('div',{class:'hint'}, def.hint) : null, list);
+    paint(); wrap.append(...[label(def.label), def.hint ? h('div',{class:'hint'}, def.hint) : null, list].filter(Boolean));
     return wrap;
   }
   if (hint) wrap.append(h('div',{class:'hint'}, hint));
@@ -957,7 +957,11 @@ function viewHome(){
       F(bi('hero_intro','Intro text',{type:'textarea', rows:3, hint:STAR}), H),
       h('div',{class:'row2'}, F(bi('hero_prefix','Rotating line — first words',{ph:'I design'}), H), h('div')),
       F(bi('hero_words','Rotating line — changing words',{type:'chips'}), H),
-      F(bi('marquee','Moving strip',{type:'chips'}), H),
+      F(bi('marquee','Moving strip — second line (italic words)',{type:'chips'}), H),
+    ]),
+    panel('Brand names strip', 'The moving row of brand names under the top of the page', [
+      h('div',{class:'row2'}, F(bi('clients_label','Small label',{ph:"Brands I've worked with"}), H), h('div')),
+      F({key:'clients', label:'Brand names', type:'chips', hint:'Leave empty to use the company names from your jobs and projects automatically.'}, H),
     ]),
     panel('Selected work', null, [ h('div',{class:'row2'}, F(bi('work_label','Small label'), H), h('div')), F(bi('work_heading','Heading',{type:'textarea', rows:2, hint:STAR}), H) ]),
     panel('About me', null, [
@@ -971,6 +975,15 @@ function viewHome(){
       h('div',{class:'row2'}, F(bi('services_label','Small label'), H), h('div')),
       F(bi('services_heading','Heading',{type:'textarea', rows:2, hint:STAR}), H),
       F({key:'services', label:'Services', type:'list', one:'service', summary: s=>tr(s.title).replace(/\*/g,''), make:()=>({title:{en:'',de:''}, text:{en:'',de:''}}),
+        fields:[ bi('title','Title',{hint:STAR}), bi('text','Description',{type:'textarea', rows:2}), bi('tags','Small tags',{type:'chips'}) ]}, H),
+    ]),
+    panel('Moving gallery', 'Big words in the middle while your project images fly past', [
+      F(bi('gallery_heading','Heading',{type:'textarea', rows:2, hint:STAR}), H),
+    ]),
+    panel('Process', 'How you work — the steps next to the animated window. Delete all steps to hide this part.', [
+      h('div',{class:'row2'}, F(bi('process_label','Small label'), H), h('div')),
+      F(bi('process_heading','Heading',{type:'textarea', rows:2, hint:STAR}), H),
+      F({key:'process', label:'Steps', type:'list', one:'step', summary: s=>tr(s.title).replace(/\*/g,'')||'New step', make:()=>({title:{en:'',de:''}, text:{en:'',de:''}}),
         fields:[ bi('title','Title',{hint:STAR}), bi('text','Description',{type:'textarea', rows:2}) ]}, H),
     ]),
     panel('Contact section', 'The dark area at the bottom', [ h('div',{class:'row2'}, F(bi('contact_label','Small label'), H), h('div')), F(bi('contact_heading','Big heading',{type:'textarea', rows:3, hint:STAR}), H) ]),
