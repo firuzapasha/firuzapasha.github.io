@@ -376,7 +376,7 @@ body.cursor-hide .cursor{opacity:0}
 }
 
 /* ---------- 3D gallery ---------- */
-.g3{position:relative;height:340vh}
+.g3{position:relative;height:200vh}
 .g3-stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;perspective:1000px;display:grid;place-items:center}
 #g3{position:absolute;inset:0}
 .g3-h{position:relative;z-index:2;text-align:center;font-size:clamp(44px,7.2vw,120px);font-weight:500;letter-spacing:-.05em;line-height:.98;pointer-events:none;padding:0 var(--pad)}
@@ -1232,7 +1232,7 @@ function buildGallery(){
   const items = PROJECTS.map(p=>cover(p));
   PROJECTS.forEach(p=>(p.gallery||[]).filter(g=>g.image && !isVid(g.image)).slice(0,2).forEach(g=>items.push(`<div class="cv"><img src="${esc(src(g.image))}" alt="" loading="lazy"></div>`)));
   if(!items.length){ g3sec.style.display='none'; G3=[]; return }
-  const n = Math.max(10, Math.min(16, items.length)), list = [];
+  const n = Math.max(8, Math.min(11, items.length)), list = [];
   for(let i=0;i<n;i++) list.push(items[i % items.length]);
   g3.innerHTML = list.map(h=>`<div class="g3-t">${h}</div>`).join('');
   G3 = [...g3.children].map((el,i)=>{ const a = i*2.39996+.5, rad = .66 + ((i*.618)%1)*.34; return {el, x:Math.cos(a)*rad*36, y:Math.sin(a)*rad*31, z0:-i*G3S} });
