@@ -963,7 +963,7 @@ const isMob = () => innerWidth < 900;
 const clamp = (v,a=0,b=1) => Math.min(b,Math.max(a,v));
 let L = 'en', C = null, PROJECTS = [], view = 'home';
 try { const s = localStorage.getItem('fp-lang'); if (s==='en'||s==='de') L = s; else if ((navigator.language||'').toLowerCase().startsWith('de')) L = 'de'; } catch(e) { if ((navigator.language||'').toLowerCase().startsWith('de')) L = 'de'; }
-const ui = k => UI[L][k];
+const ui = k => { const o = C && C.general && C.general.ui && C.general.ui[k]; const v = o && typeof o==='object' ? (o[L] || '').trim() : ''; return v || UI[L][k]; };
 const tr = v => v==null ? '' : (typeof v==='string'||typeof v==='number') ? String(v) : (v[L] || v.en || '');
 const trList = v => Array.isArray(v) ? v : (v && (v[L]&&v[L].length ? v[L] : v.en)) || [];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -1092,7 +1092,7 @@ const brandNames = H => {
   const own = trList(H.clients).filter(Boolean);
   if (own.length) return own;
   const seen = new Set(), out = [];
-  [...(C.experience.jobs||[]).map(j=>j.company), ...PROJECTS.map(p=>p.client)].forEach(n=>{ n=(n||'').trim(); if(n && !seen.has(n.toLowerCase())){ seen.add(n.toLowerCase()); out.push(n) } });
+  (C.experience.jobs||[]).map(j=>j.company).forEach(n=>{ n=(n||'').trim(); if(n && !seen.has(n.toLowerCase())){ seen.add(n.toLowerCase()); out.push(n) } });
   return out;
 };
 const track = (html, n) => { let s = ''; for(let i=0;i<n;i++) s += html; return s; };

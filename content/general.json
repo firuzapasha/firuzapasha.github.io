@@ -53,5 +53,115 @@
   "cv": {
     "en": "",
     "de": ""
+  },
+  "ui": {
+    "work": {
+      "en": "Work",
+      "de": "Arbeiten"
+    },
+    "about": {
+      "en": "About",
+      "de": "Über mich"
+    },
+    "xp": {
+      "en": "Experience",
+      "de": "Erfahrung"
+    },
+    "process": {
+      "en": "Process",
+      "de": "Prozess"
+    },
+    "contact": {
+      "en": "Contact",
+      "de": "Kontakt"
+    },
+    "viewWork": {
+      "en": "View work",
+      "de": "Arbeiten ansehen"
+    },
+    "getInTouch": {
+      "en": "Get in touch",
+      "de": "Kontakt aufnehmen"
+    },
+    "allProjects": {
+      "en": "All projects",
+      "de": "Alle Projekte"
+    },
+    "cv": {
+      "en": "Download CV",
+      "de": "Lebenslauf"
+    },
+    "emailMe": {
+      "en": "Email me",
+      "de": "E-Mail schreiben"
+    },
+    "copy": {
+      "en": "Copy",
+      "de": "Kopieren"
+    },
+    "copied": {
+      "en": "Copied ✓",
+      "de": "Kopiert ✓"
+    },
+    "education": {
+      "en": "Education",
+      "de": "Ausbildung"
+    },
+    "localTime": {
+      "en": "Local time",
+      "de": "Ortszeit"
+    },
+    "backTop": {
+      "en": "Back to top",
+      "de": "Nach oben"
+    },
+    "view": {
+      "en": "View",
+      "de": "Ansehen"
+    },
+    "backHome": {
+      "en": "Back home",
+      "de": "Zurück"
+    },
+    "all": {
+      "en": "All",
+      "de": "Alle"
+    },
+    "grid": {
+      "en": "Grid",
+      "de": "Raster"
+    },
+    "list": {
+      "en": "List",
+      "de": "Liste"
+    },
+    "openBehance": {
+      "en": "Open Behance",
+      "de": "Behance öffnen"
+    },
+    "allWork": {
+      "en": "All work",
+      "de": "Alle Arbeiten"
+    },
+    "client": {
+      "en": "Client",
+      "de": "Kunde"
+    },
+    "category": {
+      "en": "Category",
+      "de": "Kategorie"
+    },
+    "year": {
+      "en": "Year",
+      "de": "Jahr"
+    },
+    "viewBehance": {
+      "en": "View on Behance",
+      "de": "Auf Behance ansehen"
+    },
+    "nextProject": {
+      "en": "Next project",
+      "de": "Nächstes Projekt"
+    }
   }
 }

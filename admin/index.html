@@ -961,7 +961,7 @@ function viewHome(){
     ]),
     panel('Brand names strip', 'The moving row of brand names under the top of the page', [
       h('div',{class:'row2'}, F(bi('clients_label','Small label',{ph:"Brands I've worked with"}), H), h('div')),
-      F({key:'clients', label:'Brand names', type:'chips', hint:'Leave empty to use the company names from your jobs and projects automatically.'}, H),
+      F({key:'clients', label:'Brand names', type:'chips', hint:'Type a name and press Enter. Remove one with its ×. Leave empty to use the company names from your jobs.'}, H),
     ]),
     panel('Selected work', null, [ h('div',{class:'row2'}, F(bi('work_label','Small label'), H), h('div')), F(bi('work_heading','Heading',{type:'textarea', rows:2, hint:STAR}), H) ]),
     panel('About me', null, [
@@ -1010,8 +1010,10 @@ function viewExperience(){
     ]),
   ];
 }
+const UI_KEYS = [["work", "Menu: Work"], ["about", "Menu: About"], ["xp", "Menu: Experience"], ["process", "Menu: Process"], ["contact", "Menu: Contact"], ["viewWork", "Top of the page: first button"], ["getInTouch", "Top of the page: second button"], ["allProjects", "Button under Selected work"], ["cv", "CV button"], ["emailMe", "Email button"], ["copy", "Copy-email button"], ["copied", "Shown after copying the email"], ["education", "Heading above education"], ["localTime", "Footer: local time"], ["backTop", "Footer: back to top"], ["view", "Round label when the mouse is on a project"], ["backHome", "All work page: back button"], ["all", "All work page: “All” filter"], ["grid", "All work page: Grid"], ["list", "All work page: List"], ["openBehance", "All work page: Behance button"], ["allWork", "Project page: back button"], ["client", "Project page: Client"], ["category", "Project page: Category"], ["year", "Project page: Year"], ["viewBehance", "Project page: Behance button"], ["nextProject", "Project page: Next project"]];
 function viewProfile(){
   const G = DATA.general;
+  if (!G.ui || typeof G.ui!=='object') G.ui = {};
   return [
     h('p',{class:'intro'}, 'Your name, photo, contact details and links.'),
     panel('You', null, [
@@ -1034,6 +1036,7 @@ function viewProfile(){
       F(bi('header_status','Text in the top bar (computer screens)'), G),
       F(bi('mobile_badge','Extra badge on phones',{hint:'E.g. the work permit note. Leave empty to hide.'}), G),
     ]),
+    panel('Buttons & small words', 'Menu items, button texts and other small labels', [ h('p',{class:'hint'}, 'Leave a box empty to use the standard text.'), ...UI_KEYS.map(([k,l])=>F(bi(k,l), G.ui)) ], false),
     panel('Google & browser tab', null, [ F(bi('page_title','Browser tab title'), G), F(bi('page_description','Description for Google',{type:'textarea', rows:2}), G) ], false),
   ];
 }

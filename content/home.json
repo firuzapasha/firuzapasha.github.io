@@ -215,7 +215,22 @@
     "en": "Brands I've worked with",
     "de": "Marken, für die ich gearbeitet habe"
   },
-  "clients": [],
+  "clients": [
+    "MPAY",
+    "Payriff",
+    "Unibank",
+    "Spendonate",
+    "Timesoft",
+    "ZNA Agency",
+    "Web Coder",
+    "Knexel Technologies",
+    "Aile TV",
+    "Nexus Adv",
+    "Restore",
+    "Oneoffice",
+    "Carera",
+    "Digital Brain"
+  ],
   "gallery_heading": {
     "en": "Every project,\nits own *motion.*",
     "de": "Jedes Projekt,\nseine eigene *Bewegung.*"
