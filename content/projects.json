@@ -20,31 +20,31 @@
         "de": "MPAY ist eine Bezahl-App mit eigenem Terminalnetz in Aserbaidschan. Als Senior Designerin im Haus gestalte ich die Social-Media-Posts, die *neue Funktionen vorstellen* und Kundinnen und Kunden auf dem Laufenden halten – von neuen Zahlungspartnern bis zu Sicherheitshinweisen."
       },
       "body": {
-        "en": "### What I did\n\n- **New features and partners:** launch posts for new payments in the app, such as Accessbank, AzPulMat and Embafinans loans, Faberlic and tuition fees, plus border insurance at MPAY terminals with the Compulsory Insurance Bureau.\n- **Keeping customers informed:** service updates and anti-fraud reminders that are clear at a glance.\n- **3D reels:** short vertical videos, for example paying utility bills with NFC and paying Simurq Lyceum school fees in the app.\n- **Brand moments:** holiday greetings such as Constitution Day, and the campaign for MPAY's summer internship programme.\n\n### Two visual styles\n\nFrom 2022 to 2023 the posts used a soft, colourful look with playful 3D hands and emoji (see the full series on Behance). Since 2025 they use a cleaner MPAY blue with glossy 3D objects and realistic scenes.\n\n### Recognition\n\nThe 2022–2023 series on Behance has more than 100 appreciations and 1,700 views.\n\n**Tools:** Photoshop, Illustrator, After Effects, Blender",
-        "de": "### Meine Arbeit\n\n- **Neue Funktionen und Partner:** Launch-Posts für neue Zahlungen in der App, etwa Accessbank, Kredite von AzPulMat und Embafinans, Faberlic und Studiengebühren, dazu die Grenzversicherung an MPAY-Terminals mit dem Pflichtversicherungsbüro.\n- **Kunden auf dem Laufenden halten:** Service-Updates und Warnungen vor Betrug, die man auf einen Blick versteht.\n- **3D-Reels:** kurze Hochformat-Videos, zum Beispiel Nebenkosten per NFC bezahlen oder Schulgebühren des Simurq-Lyzeums in der App begleichen.\n- **Markenmomente:** Feiertagsgrüße wie zum Tag der Verfassung und die Kampagne für das Sommerpraktikum bei MPAY.\n\n### Zwei visuelle Stile\n\n2022–2023 hatten die Posts einen weichen, farbenfrohen Look mit verspielten 3D-Händen und Emojis (die ganze Serie auf Behance). Seit 2025 setzen sie auf ein klareres MPAY-Blau mit glänzenden 3D-Objekten und realistischen Szenen.\n\n### Anerkennung\n\nDie Serie von 2022–2023 hat auf Behance über 100 Appreciations und 1.700 Aufrufe.\n\n**Tools:** Photoshop, Illustrator, After Effects, Blender"
+        "en": "### What I did\n\n- **New features and partners:** launch posts for new payment options in the app, such as partner banks, loan repayments, partner stores and tuition fees, plus border insurance at MPAY terminals.\n- **Keeping customers informed:** service updates and anti-fraud reminders that are clear at a glance.\n- **3D reels:** short vertical videos, for example paying utility bills with NFC and paying school fees in the app.\n- **Brand moments:** holiday greetings such as Constitution Day, and the campaign for MPAY's summer internship programme.\n\n### Two visual styles\n\nFrom 2022 to 2023 the posts used a soft, colourful look with playful 3D hands and emoji (see the full series on Behance). Since 2025 they use a cleaner MPAY blue with glossy 3D objects and realistic scenes.\n\n### Recognition\n\nThe 2022–2023 series on Behance has more than 100 appreciations and 1,700 views.\n\n**Tools:** Photoshop, Illustrator, After Effects, Blender",
+        "de": "### Meine Arbeit\n\n- **Neue Funktionen und Partner:** Launch-Posts für neue Zahlungsmöglichkeiten in der App, etwa Partnerbanken, Kreditrückzahlungen, Partner-Shops und Studiengebühren, dazu die Grenzversicherung an MPAY-Terminals.\n- **Kunden auf dem Laufenden halten:** Service-Updates und Warnungen vor Betrug, die man auf einen Blick versteht.\n- **3D-Reels:** kurze Hochformat-Videos, zum Beispiel Nebenkosten per NFC bezahlen oder Schulgebühren in der App begleichen.\n- **Markenmomente:** Feiertagsgrüße wie zum Tag der Verfassung und die Kampagne für das Sommerpraktikum bei MPAY.\n\n### Zwei visuelle Stile\n\n2022–2023 hatten die Posts einen weichen, farbenfrohen Look mit verspielten 3D-Händen und Emojis (die ganze Serie auf Behance). Seit 2025 setzen sie auf ein klareres MPAY-Blau mit glänzenden 3D-Objekten und realistischen Szenen.\n\n### Anerkennung\n\nDie Serie von 2022–2023 hat auf Behance über 100 Appreciations und 1.700 Aufrufe.\n\n**Tools:** Photoshop, Illustrator, After Effects, Blender"
       },
       "gallery": [
         {
-          "image": "/images/uploads/mpay-accessbank-payments.webp",
+          "image": "/images/uploads/mpay-bank-payments.webp",
           "caption": {
-            "en": "New partner: Accessbank payments",
-            "de": "Neuer Partner: Accessbank-Zahlungen"
+            "en": "New partner: bank payments in the app",
+            "de": "Neuer Partner: Bankzahlungen in der App"
           },
           "wide": false
         },
         {
-          "image": "/images/uploads/mpay-azpulmat-loans.webp",
+          "image": "/images/uploads/mpay-loan-repayments.webp",
           "caption": {
-            "en": "AzPulMat loan repayments in MPAY",
-            "de": "AzPulMat-Kredite in MPAY zurückzahlen"
+            "en": "Loan repayments in MPAY",
+            "de": "Kredite in MPAY zurückzahlen"
           },
           "wide": false
         },
         {
-          "image": "/images/uploads/mpay-embafinans-loans.webp",
+          "image": "/images/uploads/mpay-loan-payments.webp",
           "caption": {
-            "en": "Embafinans loan payments",
-            "de": "Embafinans-Kreditzahlungen"
+            "en": "Loan payments on time, in the app",
+            "de": "Kreditzahlungen pünktlich in der App"
           },
           "wide": false
         },
@@ -57,18 +57,18 @@
           "wide": false
         },
         {
-          "image": "/images/uploads/mpay-simurq-lyceum.mp4",
+          "image": "/images/uploads/mpay-school-fees.mp4",
           "caption": {
-            "en": "Reel: Simurq Lyceum school fees",
-            "de": "Reel: Schulgebühren des Simurq-Lyzeums"
+            "en": "Reel: school fee payments",
+            "de": "Reel: Schulgebühren bezahlen"
           },
           "wide": false
         },
         {
-          "image": "/images/uploads/mpay-faberlic-payments.webp",
+          "image": "/images/uploads/mpay-partner-store-payments.webp",
           "caption": {
-            "en": "New partner: Faberlic payments",
-            "de": "Neuer Partner: Faberlic-Zahlungen"
+            "en": "New partner: store payments",
+            "de": "Neuer Partner: Zahlungen an Shops"
           },
           "wide": false
         },
