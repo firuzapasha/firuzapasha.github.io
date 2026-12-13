@@ -458,21 +458,118 @@
       "category": "brand",
       "status": "published",
       "featured": true,
-      "year": "",
-      "cover_image": "",
+      "year": "2023",
+      "cover_image": "/images/uploads/restore-bag.webp",
       "cover_style": "brand",
       "cover_color": "sage",
       "cover_letter": "R",
       "behance": "https://www.behance.net/gallery/175439987/Restore-Branding",
       "summary": {
-        "en": "Branding for Restore.",
-        "de": "Branding für Restore."
+        "en": "Restore is a restaurant serving national Azerbaijani cuisine. I created its brand identity: a hand-written logo, an ornament inspired by *Azerbaijani carpets*, and a warm green-and-gold system used on everything from menus to takeaway cups.",
+        "de": "Restore ist ein Restaurant mit nationaler aserbaidschanischer Küche. Ich habe die Markenidentität entwickelt: ein handgeschriebenes Logo, ein Ornament, inspiriert von *aserbaidschanischen Teppichen*, und ein warmes Grün-Gold-System für alles von der Speisekarte bis zum Coffee-to-go-Becher."
       },
       "body": {
-        "en": "",
-        "de": ""
+        "en": "### The brief\n\nA logo and brand identity that feel modern and reflect national values, with elegant colours.\n\n### What I did\n\n- **Logo:** a flowing script wordmark with the tagline \"milli dad\", which means \"national taste\".\n- **Ornament:** a stitch-like pattern drawn from Azerbaijani carpets and built from hearts, standing for care, national roots and craft.\n- **Colours and type:** deep green and warm gold with two greys, and a modern sans-serif paired with an elegant serif.\n- **Applications:** storefront sign, menu, business cards, staff uniforms, takeaway bags, cups and packaging.\n- **Copy with warmth:** the menu cover reads \"İçinde sevgi var…\" (\"There's love inside…\").\n\n**Tools:** Illustrator, Photoshop, InDesign, After Effects",
+        "de": "### Die Aufgabe\n\nEin Logo und eine Markenidentität, die modern wirken und nationale Werte widerspiegeln, mit eleganten Farben.\n\n### Meine Arbeit\n\n- **Logo:** eine schwungvolle Schreibschrift-Wortmarke mit dem Zusatz „milli dad“, was „nationaler Geschmack“ bedeutet.\n- **Ornament:** ein Muster wie gestickt, abgeleitet von aserbaidschanischen Teppichen und aus Herzen aufgebaut – für Fürsorge, nationale Wurzeln und Handwerk.\n- **Farben und Schrift:** tiefes Grün und warmes Gold mit zwei Grautönen, dazu eine moderne Sans-Serif und eine elegante Serifenschrift.\n- **Anwendungen:** Fassadenschild, Speisekarte, Visitenkarten, Uniformen, Tragetaschen, Becher und Verpackungen.\n- **Texte mit Wärme:** Auf der Speisekarte steht „İçinde sevgi var…“ („Da steckt Liebe drin…“).\n\n**Tools:** Illustrator, Photoshop, InDesign, After Effects"
       },
-      "gallery": []
+      "gallery": [
+        {
+          "image": "/images/uploads/restore-logo.webp",
+          "caption": {
+            "en": "Logo with the tagline \"milli dad\"",
+            "de": "Logo mit dem Zusatz „milli dad“"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-hero.webp",
+          "caption": {
+            "en": "The logo in the restaurant",
+            "de": "Das Logo im Restaurant"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-ornament.webp",
+          "caption": {
+            "en": "Ornament inspired by Azerbaijani carpets",
+            "de": "Ornament nach aserbaidschanischen Teppichen"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-typography.webp",
+          "caption": {
+            "en": "Brand typefaces",
+            "de": "Markenschriften"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-colours.webp",
+          "caption": {
+            "en": "Colour palette",
+            "de": "Farbpalette"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-storefront.webp",
+          "caption": {
+            "en": "Storefront sign",
+            "de": "Fassadenschild"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-menu.webp",
+          "caption": {
+            "en": "Menu",
+            "de": "Speisekarte"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-uniform.webp",
+          "caption": {
+            "en": "Staff uniform",
+            "de": "Uniform für das Team"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-bag.webp",
+          "caption": {
+            "en": "Takeaway bag",
+            "de": "Tragetasche"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-cup.webp",
+          "caption": {
+            "en": "Coffee cup",
+            "de": "Kaffeebecher"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-packaging.webp",
+          "caption": {
+            "en": "Packaging",
+            "de": "Verpackung"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-business-cards.webp",
+          "caption": {
+            "en": "Business cards",
+            "de": "Visitenkarten"
+          },
+          "wide": false
+        }
+      ]
     },
     {
       "title": {
