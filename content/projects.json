@@ -2,28 +2,125 @@
   "items": [
     {
       "title": {
-        "en": "Social Media Posters",
-        "de": "Social-Media-Poster"
+        "en": "Social Media for a Payment App",
+        "de": "Social Media für eine Bezahl-App"
       },
       "client": "MPAY",
       "category": "social",
       "status": "published",
       "featured": true,
-      "year": "",
-      "cover_image": "",
+      "year": "2022–2026",
+      "cover_image": "/images/uploads/mpay-cover.webp",
       "cover_style": "phone",
       "cover_color": "lilac",
       "cover_letter": "M",
       "behance": "https://www.behance.net/gallery/171337365/Social-Media-Posters-MPAY",
       "summary": {
-        "en": "A social media poster series for MPAY.",
-        "de": "Eine Social-Media-Posterserie für MPAY."
+        "en": "MPAY is a payment app and terminal network in Azerbaijan. As its in-house senior designer, I create the social media posts that *introduce new features* and keep customers informed, from new payment partners to security alerts.",
+        "de": "MPAY ist eine Bezahl-App mit eigenem Terminalnetz in Aserbaidschan. Als Senior Designerin im Haus gestalte ich die Social-Media-Posts, die *neue Funktionen vorstellen* und Kundinnen und Kunden auf dem Laufenden halten – von neuen Zahlungspartnern bis zu Sicherheitshinweisen."
       },
       "body": {
-        "en": "",
-        "de": ""
+        "en": "### What I did\n\n- **New features and partners:** launch posts for new payments in the app, such as Accessbank, AzPulMat and Embafinans loans, Faberlic and tuition fees, plus border insurance at MPAY terminals with the Compulsory Insurance Bureau.\n- **Keeping customers informed:** service updates and anti-fraud reminders that are clear at a glance.\n- **3D reels:** short vertical videos, for example paying utility bills with NFC and paying Simurq Lyceum school fees in the app.\n- **Brand moments:** holiday greetings such as Constitution Day, and the campaign for MPAY's summer internship programme.\n\n### Two visual styles\n\nFrom 2022 to 2023 the posts used a soft, colourful look with playful 3D hands and emoji (see the full series on Behance). Since 2025 they use a cleaner MPAY blue with glossy 3D objects and realistic scenes.\n\n### Recognition\n\nThe 2022–2023 series on Behance has more than 100 appreciations and 1,700 views.\n\n**Tools:** Photoshop, Illustrator, After Effects, Blender",
+        "de": "### Meine Arbeit\n\n- **Neue Funktionen und Partner:** Launch-Posts für neue Zahlungen in der App, etwa Accessbank, Kredite von AzPulMat und Embafinans, Faberlic und Studiengebühren, dazu die Grenzversicherung an MPAY-Terminals mit dem Pflichtversicherungsbüro.\n- **Kunden auf dem Laufenden halten:** Service-Updates und Warnungen vor Betrug, die man auf einen Blick versteht.\n- **3D-Reels:** kurze Hochformat-Videos, zum Beispiel Nebenkosten per NFC bezahlen oder Schulgebühren des Simurq-Lyzeums in der App begleichen.\n- **Markenmomente:** Feiertagsgrüße wie zum Tag der Verfassung und die Kampagne für das Sommerpraktikum bei MPAY.\n\n### Zwei visuelle Stile\n\n2022–2023 hatten die Posts einen weichen, farbenfrohen Look mit verspielten 3D-Händen und Emojis (die ganze Serie auf Behance). Seit 2025 setzen sie auf ein klareres MPAY-Blau mit glänzenden 3D-Objekten und realistischen Szenen.\n\n### Anerkennung\n\nDie Serie von 2022–2023 hat auf Behance über 100 Appreciations und 1.700 Aufrufe.\n\n**Tools:** Photoshop, Illustrator, After Effects, Blender"
       },
-      "gallery": []
+      "gallery": [
+        {
+          "image": "/images/uploads/mpay-accessbank-payments.webp",
+          "caption": {
+            "en": "New partner: Accessbank payments",
+            "de": "Neuer Partner: Accessbank-Zahlungen"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/mpay-azpulmat-loans.webp",
+          "caption": {
+            "en": "AzPulMat loan repayments in MPAY",
+            "de": "AzPulMat-Kredite in MPAY zurückzahlen"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/mpay-embafinans-loans.webp",
+          "caption": {
+            "en": "Embafinans loan payments",
+            "de": "Embafinans-Kreditzahlungen"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/mpay-nfc-utilities.mp4",
+          "caption": {
+            "en": "Reel: pay utility bills with NFC",
+            "de": "Reel: Nebenkosten per NFC bezahlen"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/mpay-simurq-lyceum.mp4",
+          "caption": {
+            "en": "Reel: Simurq Lyceum school fees",
+            "de": "Reel: Schulgebühren des Simurq-Lyzeums"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/mpay-faberlic-payments.webp",
+          "caption": {
+            "en": "New partner: Faberlic payments",
+            "de": "Neuer Partner: Faberlic-Zahlungen"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/mpay-border-insurance.webp",
+          "caption": {
+            "en": "Border insurance at MPAY terminals",
+            "de": "Grenzversicherung an MPAY-Terminals"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/mpay-tuition-payments.webp",
+          "caption": {
+            "en": "Tuition payments in the app",
+            "de": "Studiengebühren in der App"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/mpay-anti-fraud.webp",
+          "caption": {
+            "en": "Anti-fraud reminder",
+            "de": "Warnung vor Betrug"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/mpay-internship-01.webp",
+          "caption": {
+            "en": "Summer internship campaign, part 1",
+            "de": "Kampagne zum Sommerpraktikum, Teil 1"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/mpay-internship-02.webp",
+          "caption": {
+            "en": "Summer internship campaign, part 2",
+            "de": "Kampagne zum Sommerpraktikum, Teil 2"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/mpay-constitution-day.webp",
+          "caption": {
+            "en": "Constitution Day greeting",
+            "de": "Gruß zum Tag der Verfassung"
+          },
+          "wide": false
+        }
+      ]
     },
     {
       "title": {
