@@ -255,6 +255,96 @@
     },
     {
       "title": {
+        "en": "3D Motion Reels",
+        "de": "3D-Motion-Reels"
+      },
+      "client": "Payriff & MPAY",
+      "category": "motion",
+      "status": "published",
+      "featured": true,
+      "year": "2025",
+      "cover_image": "/images/uploads/reels-cover.webp",
+      "cover_style": "motion",
+      "cover_color": "ink",
+      "cover_letter": "3D",
+      "behance": "",
+      "summary": {
+        "en": "Short vertical 3D videos for two payment brands, Payriff and MPAY. Each reel turns one product message, such as a new feature, a milestone or a holiday, into *a few seconds of motion*.",
+        "de": "Kurze 3D-Videos im Hochformat für zwei Zahlungsmarken, Payriff und MPAY. Jedes Reel macht aus einer Produktbotschaft, etwa einer neuen Funktion, einem Jubiläum oder einem Feiertag, *ein paar Sekunden Bewegung*."
+      },
+      "body": {
+        "en": "### What I did\n\n- **From idea to final render:** concept, 3D scenes, animation and on-screen text.\n- **Product features:** one-click card payments, paying at checkout through a partner bank's app, a transport card with QR tickets, and accepting payments from abroad.\n- **Brand moments:** Payriff's 5th anniversary, a brand reel about easy payments, a reel inviting businesses to sign up, and MPAY's New Year video.\n- **Made for the feed:** 9:16 format, 10–26 seconds, with short text that works without sound.\n\n**Tools:** Blender, After Effects",
+        "de": "### Meine Arbeit\n\n- **Von der Idee bis zum fertigen Rendering:** Konzept, 3D-Szenen, Animation und Text im Bild.\n- **Produktfunktionen:** Kartenzahlung mit einem Klick, Bezahlen an der Kasse über die App einer Partnerbank, eine Verkehrskarte mit QR-Tickets und Zahlungen aus dem Ausland empfangen.\n- **Markenmomente:** das 5-jährige Jubiläum von Payriff, ein Marken-Reel über einfaches Bezahlen, ein Reel, das Unternehmen zur Anmeldung einlädt, und das Neujahrsvideo von MPAY.\n- **Für den Feed gemacht:** Format 9:16, 10–26 Sekunden, mit kurzem Text, der auch ohne Ton funktioniert.\n\n**Tools:** Blender, After Effects"
+      },
+      "gallery": [
+        {
+          "image": "/images/uploads/reel-payriff-5-years.mp4",
+          "caption": {
+            "en": "Payriff: 5 years as a payment partner",
+            "de": "Payriff: 5 Jahre Zahlungspartner"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/reel-payriff-oneclick.mp4",
+          "caption": {
+            "en": "Payriff: one-click payments",
+            "de": "Payriff: Bezahlen mit einem Klick"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/reel-payriff-international-payments.mp4",
+          "caption": {
+            "en": "Payriff: payments from abroad",
+            "de": "Payriff: Zahlungen aus dem Ausland"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/reel-mpay-new-year.mp4",
+          "caption": {
+            "en": "MPAY: New Year video",
+            "de": "MPAY: Neujahrsvideo"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/reel-payriff-brand.mp4",
+          "caption": {
+            "en": "Payriff: brand reel",
+            "de": "Payriff: Marken-Reel"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/reel-payriff-merchant-signup.mp4",
+          "caption": {
+            "en": "Payriff: free sign-up for businesses",
+            "de": "Payriff: kostenlose Anmeldung für Unternehmen"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/reel-payriff-bank-app-checkout.mp4",
+          "caption": {
+            "en": "Payriff: checkout through a bank app",
+            "de": "Payriff: Bezahlen über eine Banking-App"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/reel-payriff-transport-card.mp4",
+          "caption": {
+            "en": "Payriff: transport card with QR tickets",
+            "de": "Payriff: Verkehrskarte mit QR-Tickets"
+          },
+          "wide": false
+        }
+      ]
+    },
+    {
+      "title": {
         "en": "Restore — Branding",
         "de": "Restore — Branding"
       },
