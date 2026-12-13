@@ -52,28 +52,109 @@
     },
     {
       "title": {
-        "en": "Social Media Posters",
-        "de": "Social-Media-Poster"
+        "en": "Social Media Campaigns",
+        "de": "Social-Media-Kampagnen"
       },
       "client": "Nexus Adv",
       "category": "social",
       "status": "published",
       "featured": true,
-      "year": "",
-      "cover_image": "",
+      "year": "2025–2026",
+      "cover_image": "/images/uploads/nexus-cover.webp",
       "cover_style": "posters",
       "cover_color": "coral",
       "cover_letter": "N",
       "behance": "https://www.behance.net/gallery/221811189/Social-Media-Posters-for-Nexus-Adv",
       "summary": {
-        "en": "Social media posters for Nexus Adv.",
-        "de": "Social-Media-Poster für Nexus Adv."
+        "en": "Nexus Adv helps people start and grow careers in business analysis, product management and AI. I designed their social media content across courses, bootcamps, webinars and corporate training, from launch announcements to *student success stories*.",
+        "de": "Nexus Adv begleitet Menschen beim Einstieg und Aufstieg in Business-Analyse, Produktmanagement und KI. Ich habe die Social-Media-Inhalte für Kurse, Bootcamps, Webinare und Firmentrainings gestaltet, von Kursankündigungen bis zu *Erfolgsgeschichten der Teilnehmenden*."
       },
       "body": {
-        "en": "",
-        "de": ""
+        "en": "### What I did\n\n- **Visual system:** Nexus blue, bright gradients, glossy 3D objects modelled in Blender and bold headlines, so every post is recognisable at a glance in the feed.\n- **Launch campaigns:** the AI Product Owner course, AI Automation Bootcamp, AI-enabled BA Bootcamp, Business Analyst Bootcamp and an SEO course. Each shows the start date, format and mentor up front.\n- **Trust-building series:** job offers students received, client reviews, \"Analyst Talks\" webinars and career consultations.\n- **Corporate:** the training announcement for Pasha Insurance.\n- **Motion:** a flip-clock countdown for the free \"Problem to Product\" sprint.\n\n### Result\n\nAfter the campaigns, Nexus saw a strong wave of sign-ups for its courses and bootcamps.\n\n**Tools:** Photoshop, Illustrator, Blender",
+        "de": "### Meine Arbeit\n\n- **Visuelles System:** Nexus-Blau, leuchtende Verläufe, glänzende 3D-Objekte aus Blender und starke Headlines, damit jeder Post im Feed sofort erkennbar ist.\n- **Launch-Kampagnen:** für den Kurs „AI Product Owner“, das „AI Automation Bootcamp“, das „AI-enabled BA Bootcamp“, das „Business Analyst Bootcamp“ und einen SEO-Kurs – jeweils mit Startdatum, Format und Mentor auf einen Blick.\n- **Vertrauensbildende Serien:** Jobangebote von Teilnehmenden, Kundenbewertungen, „Analyst Talks“-Webinare und Karriereberatung.\n- **Corporate:** die Ankündigung eines Firmentrainings für Pasha Insurance.\n- **Motion:** ein animierter Flip-Clock-Countdown für den kostenlosen „Problem to Product“-Sprint.\n\n### Ergebnis\n\nNach den Kampagnen meldeten sich viele neue Teilnehmende für die Kurse und Bootcamps von Nexus an.\n\n**Tools:** Photoshop, Illustrator, Blender"
       },
-      "gallery": []
+      "gallery": [
+        {
+          "image": "/images/uploads/nexus-ai-product-owner-cube.webp",
+          "caption": {
+            "en": "AI Product Owner course: launch poster",
+            "de": "Kurs „AI Product Owner“: Launch-Poster"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/nexus-ai-product-owner-roadmap.webp",
+          "caption": {
+            "en": "AI Product Owner course: from problem to product",
+            "de": "Kurs „AI Product Owner“: vom Problem zum Produkt"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/nexus-sprint-countdown.mp4",
+          "caption": {
+            "en": "Flip-clock countdown for the free sprint",
+            "de": "Flip-Clock-Countdown für den kostenlosen Sprint"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/nexus-ai-product-owner-apply.webp",
+          "caption": {
+            "en": "AI Product Owner course: call to apply",
+            "de": "Kurs „AI Product Owner“: Aufruf zur Bewerbung"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/nexus-ai-automation-bootcamp.webp",
+          "caption": {
+            "en": "AI Automation Bootcamp with the mentor",
+            "de": "AI Automation Bootcamp mit dem Mentor"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/nexus-ai-enabled-ba-bootcamp.webp",
+          "caption": {
+            "en": "AI-enabled BA Bootcamp, in Azerbaijani",
+            "de": "AI-enabled BA Bootcamp, auf Aserbaidschanisch"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/nexus-client-job-offer.webp",
+          "caption": {
+            "en": "Success story: a client's job offer",
+            "de": "Erfolgsgeschichte: das Jobangebot eines Kunden"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/nexus-career-consultation.webp",
+          "caption": {
+            "en": "Career consultation",
+            "de": "Karriereberatung"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/nexus-pasha-insurance-training.webp",
+          "caption": {
+            "en": "Corporate training for Pasha Insurance",
+            "de": "Firmentraining für Pasha Insurance"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/nexus-product-management-books.webp",
+          "caption": {
+            "en": "Product management reading list",
+            "de": "Leseliste zum Produktmanagement"
+          },
+          "wide": false
+        }
+      ]
     },
     {
       "title": {
