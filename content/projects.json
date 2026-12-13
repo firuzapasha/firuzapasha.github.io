@@ -273,8 +273,8 @@
         "de": "Kurze 3D-Videos im Hochformat für zwei Zahlungsmarken, Payriff und MPAY. Jedes Reel macht aus einer Produktbotschaft, etwa einer neuen Funktion, einem Jubiläum oder einem Feiertag, *ein paar Sekunden Bewegung*."
       },
       "body": {
-        "en": "### What I did\n\n- **From idea to final render:** concept, 3D scenes, animation and on-screen text.\n- **Product features:** one-click card payments, paying at checkout through a partner bank's app, a transport card with QR tickets, and accepting payments from abroad.\n- **Brand moments:** Payriff's 5th anniversary, a brand reel about easy payments, a reel inviting businesses to sign up, and MPAY's New Year video.\n- **Made for the feed:** 9:16 format, 10–26 seconds, with short text that works without sound.\n\n**Tools:** Blender, After Effects",
-        "de": "### Meine Arbeit\n\n- **Von der Idee bis zum fertigen Rendering:** Konzept, 3D-Szenen, Animation und Text im Bild.\n- **Produktfunktionen:** Kartenzahlung mit einem Klick, Bezahlen an der Kasse über die App einer Partnerbank, eine Verkehrskarte mit QR-Tickets und Zahlungen aus dem Ausland empfangen.\n- **Markenmomente:** das 5-jährige Jubiläum von Payriff, ein Marken-Reel über einfaches Bezahlen, ein Reel, das Unternehmen zur Anmeldung einlädt, und das Neujahrsvideo von MPAY.\n- **Für den Feed gemacht:** Format 9:16, 10–26 Sekunden, mit kurzem Text, der auch ohne Ton funktioniert.\n\n**Tools:** Blender, After Effects"
+        "en": "### What I did\n\n- **From idea to final render:** concept, 3D scenes, animation and on-screen text.\n- **Product features:** one-click card payments, paying at checkout through a partner bank's app, a transport card with QR tickets, and accepting payments from abroad.\n- **Brand moments:** Payriff's 5th anniversary, a brand reel about easy payments, a reel inviting businesses to sign up, and MPAY's New Year and Novruz videos.\n- **Made for the feed:** 9:16 format, 10–26 seconds, with short text that works without sound.\n\n**Tools:** Blender, After Effects",
+        "de": "### Meine Arbeit\n\n- **Von der Idee bis zum fertigen Rendering:** Konzept, 3D-Szenen, Animation und Text im Bild.\n- **Produktfunktionen:** Kartenzahlung mit einem Klick, Bezahlen an der Kasse über die App einer Partnerbank, eine Verkehrskarte mit QR-Tickets und Zahlungen aus dem Ausland empfangen.\n- **Markenmomente:** das 5-jährige Jubiläum von Payriff, ein Marken-Reel über einfaches Bezahlen, ein Reel, das Unternehmen zur Anmeldung einlädt, und die Videos von MPAY zu Neujahr und zum Novruz-Fest.\n- **Für den Feed gemacht:** Format 9:16, 10–26 Sekunden, mit kurzem Text, der auch ohne Ton funktioniert.\n\n**Tools:** Blender, After Effects"
       },
       "gallery": [
         {
@@ -302,6 +302,14 @@
           "wide": false
         },
         {
+          "image": "/images/uploads/reel-payriff-brand.mp4",
+          "caption": {
+            "en": "Payriff: brand reel",
+            "de": "Payriff: Marken-Reel"
+          },
+          "wide": false
+        },
+        {
           "image": "/images/uploads/reel-mpay-new-year.mp4",
           "caption": {
             "en": "MPAY: New Year video",
@@ -310,10 +318,10 @@
           "wide": false
         },
         {
-          "image": "/images/uploads/reel-payriff-brand.mp4",
+          "image": "/images/uploads/reel-mpay-novruz.mp4",
           "caption": {
-            "en": "Payriff: brand reel",
-            "de": "Payriff: Marken-Reel"
+            "en": "MPAY: Novruz holiday greeting",
+            "de": "MPAY: Gruß zum Novruz-Fest"
           },
           "wide": false
         },
@@ -330,6 +338,14 @@
           "caption": {
             "en": "Payriff: checkout through a bank app",
             "de": "Payriff: Bezahlen über eine Banking-App"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/reel-payriff-bank-app-no-card.mp4",
+          "caption": {
+            "en": "Payriff: pay through a bank app without card details",
+            "de": "Payriff: über eine Banking-App bezahlen, ohne Kartendaten"
           },
           "wide": false
         },
