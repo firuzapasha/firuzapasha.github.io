@@ -469,8 +469,8 @@
         "de": "Restore ist ein Restaurant mit nationaler aserbaidschanischer Küche. Ich habe die Markenidentität entwickelt: ein handgeschriebenes Logo, ein Ornament, inspiriert von *aserbaidschanischen Teppichen*, und ein warmes Grün-Gold-System für alles von der Speisekarte bis zum Coffee-to-go-Becher."
       },
       "body": {
-        "en": "### The brief\n\nA logo and brand identity that feel modern and reflect national values, with elegant colours.\n\n### What I did\n\n- **Logo:** a flowing script wordmark with the tagline \"milli dad\", which means \"national taste\".\n- **Ornament:** a stitch-like pattern drawn from Azerbaijani carpets and built from hearts, standing for care, national roots and craft.\n- **Colours and type:** deep green and warm gold with two greys, and a modern sans-serif paired with an elegant serif.\n- **Applications:** storefront sign, menu, business cards, staff uniforms, takeaway bags, cups and packaging.\n- **Copy with warmth:** the menu cover reads \"İçinde sevgi var…\" (\"There's love inside…\").\n\n**Tools:** Illustrator, Photoshop, InDesign, After Effects",
-        "de": "### Die Aufgabe\n\nEin Logo und eine Markenidentität, die modern wirken und nationale Werte widerspiegeln, mit eleganten Farben.\n\n### Meine Arbeit\n\n- **Logo:** eine schwungvolle Schreibschrift-Wortmarke mit dem Zusatz „milli dad“, was „nationaler Geschmack“ bedeutet.\n- **Ornament:** ein Muster wie gestickt, abgeleitet von aserbaidschanischen Teppichen und aus Herzen aufgebaut – für Fürsorge, nationale Wurzeln und Handwerk.\n- **Farben und Schrift:** tiefes Grün und warmes Gold mit zwei Grautönen, dazu eine moderne Sans-Serif und eine elegante Serifenschrift.\n- **Anwendungen:** Fassadenschild, Speisekarte, Visitenkarten, Uniformen, Tragetaschen, Becher und Verpackungen.\n- **Texte mit Wärme:** Auf der Speisekarte steht „İçinde sevgi var…“ („Da steckt Liebe drin…“).\n\n**Tools:** Illustrator, Photoshop, InDesign, After Effects"
+        "en": "### The brief\n\nA logo and brand identity that feel modern and reflect national values, with elegant colours.\n\n### What I did\n\n- **Logo:** a flowing script wordmark with the tagline \"milli dad\", which means \"national taste\".\n- **Ornament:** a stitch-like pattern drawn from Azerbaijani carpets and built from hearts, standing for care, national roots and craft.\n- **Colours and type:** deep green and warm gold with two greys, and a modern sans-serif paired with an elegant serif.\n- **Applications:** storefront sign, menu, business cards, staff uniforms, napkin rings, takeaway bags, cups, sugar sticks and packaging, plus an animated version of the ornament.\n- **Copy with warmth:** the menu cover reads \"İçinde sevgi var…\" (\"There's love inside…\").\n\n**Tools:** Illustrator, Photoshop, InDesign, After Effects",
+        "de": "### Die Aufgabe\n\nEin Logo und eine Markenidentität, die modern wirken und nationale Werte widerspiegeln, mit eleganten Farben.\n\n### Meine Arbeit\n\n- **Logo:** eine schwungvolle Schreibschrift-Wortmarke mit dem Zusatz „milli dad“, was „nationaler Geschmack“ bedeutet.\n- **Ornament:** ein Muster wie gestickt, abgeleitet von aserbaidschanischen Teppichen und aus Herzen aufgebaut – für Fürsorge, nationale Wurzeln und Handwerk.\n- **Farben und Schrift:** tiefes Grün und warmes Gold mit zwei Grautönen, dazu eine moderne Sans-Serif und eine elegante Serifenschrift.\n- **Anwendungen:** Fassadenschild, Speisekarte, Visitenkarten, Uniformen, Serviettenringe, Tragetaschen, Becher, Zuckersticks und Verpackungen, dazu eine animierte Version des Ornaments.\n- **Texte mit Wärme:** Auf der Speisekarte steht „İçinde sevgi var…“ („Da steckt Liebe drin…“).\n\n**Tools:** Illustrator, Photoshop, InDesign, After Effects"
       },
       "gallery": [
         {
@@ -530,10 +530,26 @@
           "wide": false
         },
         {
+          "image": "/images/uploads/restore-napkin-ring.webp",
+          "caption": {
+            "en": "Napkin ring",
+            "de": "Serviettenring"
+          },
+          "wide": false
+        },
+        {
           "image": "/images/uploads/restore-uniform.webp",
           "caption": {
             "en": "Staff uniform",
             "de": "Uniform für das Team"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-business-cards.webp",
+          "caption": {
+            "en": "Business cards",
+            "de": "Visitenkarten"
           },
           "wide": false
         },
@@ -554,20 +570,36 @@
           "wide": false
         },
         {
-          "image": "/images/uploads/restore-packaging.webp",
+          "image": "/images/uploads/restore-takeaway-pack.webp",
           "caption": {
-            "en": "Packaging",
-            "de": "Verpackung"
+            "en": "Takeaway pack",
+            "de": "Take-away-Verpackung"
           },
           "wide": false
         },
         {
-          "image": "/images/uploads/restore-business-cards.webp",
+          "image": "/images/uploads/restore-sugar-sticks.webp",
           "caption": {
-            "en": "Business cards",
-            "de": "Visitenkarten"
+            "en": "Sugar sticks",
+            "de": "Zuckersticks"
           },
           "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-packaging.webp",
+          "caption": {
+            "en": "Wet wipe pack",
+            "de": "Feuchttuch-Verpackung"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/restore-ornament-animation.mp4",
+          "caption": {
+            "en": "Animated ornament",
+            "de": "Animiertes Ornament"
+          },
+          "wide": true
         }
       ]
     },
