@@ -361,6 +361,96 @@
     },
     {
       "title": {
+        "en": "3D Social Media Posters",
+        "de": "3D-Social-Media-Poster"
+      },
+      "client": "Payriff & MPAY",
+      "category": "social",
+      "status": "published",
+      "featured": false,
+      "year": "2025–2026",
+      "cover_image": "/images/uploads/p3d-cover.webp",
+      "cover_style": "3d",
+      "cover_color": "sky",
+      "cover_letter": "3D",
+      "behance": "",
+      "summary": {
+        "en": "3D posters for two payment brands, Payriff and MPAY. Each one turns a simple message, such as a new payment option, a security update or opening hours, into *one clear 3D scene*.",
+        "de": "3D-Poster für zwei Zahlungsmarken, Payriff und MPAY. Jedes macht aus einer einfachen Botschaft, etwa einer neuen Zahlungsmöglichkeit, einem Sicherheits-Update oder Öffnungszeiten, *eine klare 3D-Szene*."
+      },
+      "body": {
+        "en": "### What I did\n\n- **One message, one object:** each poster is built around a single 3D object that tells the story at a glance: a shield for security, a calendar for deadlines, a folder for job openings.\n- **New features:** new partner banks, loan payments and tuition payments in the MPAY app.\n- **Trust and security:** secure payments and a new international security certificate for Payriff.\n- **Service updates:** holiday opening hours and the customer hotline for Payriff's transport card.\n- **Recruiting:** a hiring post for MPAY.\n- **Two palettes, one style:** Payriff's teal and MPAY's blue, both in the same glossy 3D look.\n\n**Tools:** Blender, Photoshop",
+        "de": "### Meine Arbeit\n\n- **Eine Botschaft, ein Objekt:** Jedes Poster baut auf einem einzigen 3D-Objekt auf, das die Geschichte auf einen Blick erzählt: ein Schild für Sicherheit, ein Kalender für Fristen, ein Ordner für Stellenangebote.\n- **Neue Funktionen:** neue Partnerbanken, Kreditzahlungen und Studiengebühren in der MPAY-App.\n- **Vertrauen und Sicherheit:** sicheres Bezahlen und ein neues internationales Sicherheitszertifikat für Payriff.\n- **Service-Updates:** Öffnungszeiten an Feiertagen und die Kunden-Hotline für die Verkehrskarte von Payriff.\n- **Recruiting:** eine Stellenanzeige für MPAY.\n- **Zwei Farbwelten, ein Stil:** das Türkis von Payriff und das Blau von MPAY, beide im selben glänzenden 3D-Look.\n\n**Tools:** Blender, Photoshop"
+      },
+      "gallery": [
+        {
+          "image": "/images/uploads/p3d-payriff-secure-payments.webp",
+          "caption": {
+            "en": "Payriff: easy and secure payments",
+            "de": "Payriff: einfach und sicher bezahlen"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/p3d-payriff-security-certificate.webp",
+          "caption": {
+            "en": "Payriff: a new international security certificate",
+            "de": "Payriff: ein neues internationales Sicherheitszertifikat"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/p3d-transport-card-holiday-hours.webp",
+          "caption": {
+            "en": "Transport card: holiday opening hours",
+            "de": "Verkehrskarte: Öffnungszeiten an Feiertagen"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/p3d-transport-card-hotline.webp",
+          "caption": {
+            "en": "Transport card: customer hotline",
+            "de": "Verkehrskarte: Kunden-Hotline"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/p3d-mpay-hiring.webp",
+          "caption": {
+            "en": "MPAY is hiring",
+            "de": "MPAY sucht Verstärkung"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/p3d-mpay-loan-payments.webp",
+          "caption": {
+            "en": "MPAY: loan payments in the app",
+            "de": "MPAY: Kreditzahlungen in der App"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/p3d-mpay-tuition-payments.webp",
+          "caption": {
+            "en": "MPAY: tuition payments",
+            "de": "MPAY: Studiengebühren"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/p3d-mpay-partner-bank.webp",
+          "caption": {
+            "en": "MPAY: payments to a new partner bank",
+            "de": "MPAY: Zahlungen an eine neue Partnerbank"
+          },
+          "wide": false
+        }
+      ]
+    },
+    {
+      "title": {
         "en": "Restore — Branding",
         "de": "Restore — Branding"
       },
