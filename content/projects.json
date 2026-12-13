@@ -597,6 +597,250 @@
     },
     {
       "title": {
+        "en": "Social Media for an Ad-Tech Platform",
+        "de": "Social Media für eine Ad-Tech-Plattform"
+      },
+      "client": "Wehoads",
+      "category": "social",
+      "status": "published",
+      "featured": false,
+      "year": "2026",
+      "cover_image": "/images/uploads/wehoads-cover.webp",
+      "cover_style": "3d",
+      "cover_color": "sage",
+      "cover_letter": "W",
+      "behance": "",
+      "summary": {
+        "en": "Wehoads automates advertising: it moves budget to the ads that fit real-world conditions, such as the weather or pollen levels. I designed its social media posts, which explain *data-driven advertising* through simple, visual scenarios.",
+        "de": "Wehoads automatisiert Werbung: Das Budget fließt in die Anzeigen, die zu den realen Bedingungen passen, etwa zum Wetter oder zum Pollenflug. Ich habe die Social-Media-Posts gestaltet, die *datengesteuerte Werbung* mit einfachen, anschaulichen Szenarien erklären."
+      },
+      "body": {
+        "en": "### What I did\n\n- **If-then scenarios:** a carousel that explains the idea with everyday examples. When it's over 39°C, more budget goes to air-conditioner ads; when rain is coming, umbrella ads get a boost; when pollen is high, allergy ads do.\n- **Product posts:** the dashboard on a laptop, one place for every advertising platform, and what the automation can do.\n- **Brand look:** deep green with glowing light, glass and 3D objects, and the lightning-bolt logo.\n- **Motion:** a short vertical brand video.\n\n**Tools:** Photoshop, Illustrator, After Effects",
+        "de": "### Meine Arbeit\n\n- **Wenn-dann-Szenarien:** ein Karussell, das die Idee mit Alltagsbeispielen erklärt. Bei über 39 °C fließt mehr Budget in Anzeigen für Klimaanlagen, wenn Regen kommt, in Regenschirm-Anzeigen, und bei starkem Pollenflug in Anzeigen für Allergiemittel.\n- **Produkt-Posts:** das Dashboard auf dem Laptop, ein Ort für alle Werbeplattformen und was die Automatisierung übernimmt.\n- **Marken-Look:** tiefes Grün mit leuchtendem Licht, Glas- und 3D-Objekten und dem Blitz-Logo.\n- **Motion:** ein kurzes Markenvideo im Hochformat.\n\n**Tools:** Photoshop, Illustrator, After Effects"
+      },
+      "gallery": [
+        {
+          "image": "/images/uploads/wehoads-budget-demand.webp",
+          "caption": {
+            "en": "Spend your budget where demand is",
+            "de": "Budget dort ausgeben, wo Nachfrage ist"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/wehoads-difference-data.webp",
+          "caption": {
+            "en": "The difference is in the data",
+            "de": "Der Unterschied liegt in den Daten"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/wehoads-all-platforms.webp",
+          "caption": {
+            "en": "All your ad platforms in one place",
+            "de": "Alle Werbeplattformen an einem Ort"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/wehoads-what-it-automates.webp",
+          "caption": {
+            "en": "What the automation does",
+            "de": "Was die Automatisierung übernimmt"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/wehoads-scenario-heat.webp",
+          "caption": {
+            "en": "Scenario: heatwave",
+            "de": "Szenario: Hitzewelle"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/wehoads-scenario-rain.webp",
+          "caption": {
+            "en": "Scenario: rain is coming",
+            "de": "Szenario: Regen kommt"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/wehoads-scenario-pollen.webp",
+          "caption": {
+            "en": "Scenario: high pollen",
+            "de": "Szenario: starker Pollenflug"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/wehoads-scenario-react.webp",
+          "caption": {
+            "en": "Conditions change, Wehoads reacts",
+            "de": "Bedingungen ändern sich, Wehoads reagiert"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/wehoads-smarter-automation.webp",
+          "caption": {
+            "en": "Smarter automation",
+            "de": "Intelligentere Automatisierung"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/wehoads-who-for.webp",
+          "caption": {
+            "en": "Who Wehoads is for",
+            "de": "Für wen Wehoads gemacht ist"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/wehoads-ready-to-adapt.webp",
+          "caption": {
+            "en": "Is your business ready to adapt?",
+            "de": "Ist dein Unternehmen bereit, sich anzupassen?"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/wehoads-brand-video.mp4",
+          "caption": {
+            "en": "Brand video",
+            "de": "Markenvideo"
+          },
+          "wide": false
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Social Media for a Coffee Shop",
+        "de": "Social Media für ein Café"
+      },
+      "client": "Coffee Buddha",
+      "category": "social",
+      "status": "published",
+      "featured": false,
+      "year": "2025",
+      "cover_image": "/images/uploads/coffeebuddha-cover.webp",
+      "cover_style": "posters",
+      "cover_color": "sage",
+      "cover_letter": "C",
+      "behance": "",
+      "summary": {
+        "en": "Coffee Buddha is a coffee shop. I designed its social media posts: drinks and desserts, a breakfast offer and opening hours, built on big playful type, *warm, light-filled photography* and the brand's teal.",
+        "de": "Coffee Buddha ist ein Café. Ich habe die Social-Media-Posts gestaltet: Getränke und Desserts, ein Frühstücksangebot und die Öffnungszeiten – mit großer, verspielter Typografie, *warmer, heller Fotografie* und dem Türkis der Marke."
+      },
+      "body": {
+        "en": "### What I did\n\n- **Product posts:** coffee, mocha, espresso, iced latte, matcha and desserts, each with a short, playful headline in Azerbaijani.\n- **Wordplay:** lines such as \"Start your morning with espresso\" and, for a raspberry cheesecake, \"Take the red route this morning\".\n- **An interactive idea:** a heart-shaped maze with the headline \"Find the way to taste\".\n- **Offers and info:** a croissant-and-coffee breakfast deal and the opening hours.\n- **Brand system:** the elephant logo, teal with orange accents, bold rounded type and bright photography.\n\n**Tools:** Photoshop, Illustrator",
+        "de": "### Meine Arbeit\n\n- **Produkt-Posts:** Kaffee, Mocha, Espresso, Iced Latte, Matcha und Desserts, jeweils mit einer kurzen, verspielten Headline auf Aserbaidschanisch.\n- **Wortspiele:** etwa „Beginne den Morgen mit Espresso“ und für einen Himbeer-Cheesecake „Nimm heute Morgen den roten Weg“.\n- **Eine interaktive Idee:** ein Labyrinth in Herzform mit der Headline „Finde den Weg zum Genuss“.\n- **Angebote und Infos:** ein Frühstücksangebot mit Croissant und Kaffee sowie die Öffnungszeiten.\n- **Markensystem:** das Elefanten-Logo, Türkis mit orangen Akzenten, kräftige runde Schrift und helle Fotografie.\n\n**Tools:** Photoshop, Illustrator"
+      },
+      "gallery": [
+        {
+          "image": "/images/uploads/coffeebuddha-coffee.webp",
+          "caption": {
+            "en": "Coffee",
+            "de": "Kaffee"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/coffeebuddha-iced-latte.webp",
+          "caption": {
+            "en": "Iced latte: cool like summer",
+            "de": "Iced Latte: kühl wie der Sommer"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/coffeebuddha-mocha.webp",
+          "caption": {
+            "en": "Mocha",
+            "de": "Mocha"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/coffeebuddha-whats-with-it.webp",
+          "caption": {
+            "en": "What goes with your coffee?",
+            "de": "Was passt zu deinem Kaffee?"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/coffeebuddha-espresso.webp",
+          "caption": {
+            "en": "Start your morning with espresso",
+            "de": "Beginne den Morgen mit Espresso"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/coffeebuddha-matcha.webp",
+          "caption": {
+            "en": "Matcha and crêpe cake",
+            "de": "Matcha und Crêpe-Torte"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/coffeebuddha-break-time.webp",
+          "caption": {
+            "en": "It's break time",
+            "de": "Zeit für eine Pause"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/coffeebuddha-logo-beans.webp",
+          "caption": {
+            "en": "Brand post",
+            "de": "Marken-Post"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/coffeebuddha-opening-hours.webp",
+          "caption": {
+            "en": "Opening hours",
+            "de": "Öffnungszeiten"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/coffeebuddha-cheesecake.webp",
+          "caption": {
+            "en": "Raspberry cheesecake",
+            "de": "Himbeer-Cheesecake"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/coffeebuddha-maze.webp",
+          "caption": {
+            "en": "Find the way to taste",
+            "de": "Finde den Weg zum Genuss"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/coffeebuddha-croissant-offer.webp",
+          "caption": {
+            "en": "Croissant and coffee offer",
+            "de": "Angebot: Croissant und Kaffee"
+          },
+          "wide": false
+        }
+      ]
+    },
+    {
+      "title": {
         "en": "Restore — Branding",
         "de": "Restore — Branding"
       },
