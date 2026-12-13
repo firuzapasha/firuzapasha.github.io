@@ -451,6 +451,152 @@
     },
     {
       "title": {
+        "en": "Social Media for a Creator Platform",
+        "de": "Social Media für eine Creator-Plattform"
+      },
+      "client": "Batcha",
+      "category": "social",
+      "status": "published",
+      "featured": false,
+      "year": "2025",
+      "cover_image": "/images/uploads/batcha-cover.webp",
+      "cover_style": "phone",
+      "cover_color": "lilac",
+      "cover_letter": "B",
+      "behance": "",
+      "summary": {
+        "en": "Batcha is a platform where creators fund their next video with help from their fans: they share a trailer, backers fund it, and backers vote on the final video. I designed Batcha's social media launch content: posts, carousels, stories and short videos that *explain a new idea simply*.",
+        "de": "Batcha ist eine Plattform, auf der Creator ihr nächstes Video mit Hilfe ihrer Fans finanzieren: Sie teilen einen Trailer, Unterstützer finanzieren ihn und stimmen über das fertige Video ab. Ich habe die Social-Media-Inhalte zum Start gestaltet: Posts, Karussells, Stories und kurze Videos, die *eine neue Idee einfach erklären*."
+      },
+      "body": {
+        "en": "### The challenge\n\nA new kind of platform has to be explained before people will try it. Each post makes one part of the idea clear: what Batcha is, how it works and why it's worth joining.\n\n### What I did\n\n- **Explainers:** \"How Batcha works\", \"What is Batcha?\" and a step-by-step guide to installing the app.\n- **Carousels:** swipeable posts that walk through the idea slide by slide, from \"Batcha changes the game\" to the kinds of content creators can offer.\n- **Tips series:** stories with practical advice for creators and for backers.\n- **Motion:** short app-demo videos about creating a trailer, uploading the final video and voting.\n- **Visual system:** bold purple-to-pink gradients, glossy 3D icons and holographic stickers, combined with real app screens.\n\n**Tools:** Photoshop, Illustrator, After Effects",
+        "de": "### Die Herausforderung\n\nEine neue Art von Plattform muss erklärt werden, bevor Menschen sie ausprobieren. Jeder Post macht einen Teil der Idee klar: was Batcha ist, wie es funktioniert und warum es sich lohnt, dabei zu sein.\n\n### Meine Arbeit\n\n- **Erklär-Posts:** „How Batcha works“, „What is Batcha?“ und eine Schritt-für-Schritt-Anleitung zur Installation der App.\n- **Karussells:** Posts zum Durchwischen, die die Idee Folie für Folie erklären – von „Batcha changes the game“ bis zu den Inhalten, die Creator anbieten können.\n- **Tipps-Serie:** Stories mit praktischen Tipps für Creator und für Unterstützer.\n- **Motion:** kurze App-Demo-Videos zum Erstellen eines Trailers, zum Hochladen des fertigen Videos und zur Abstimmung.\n- **Visuelles System:** kräftige Verläufe von Lila zu Pink, glänzende 3D-Icons und holografische Sticker, kombiniert mit echten App-Screens.\n\n**Tools:** Photoshop, Illustrator, After Effects"
+      },
+      "gallery": [
+        {
+          "image": "/images/uploads/batcha-how-it-works.webp",
+          "caption": {
+            "en": "How Batcha works",
+            "de": "So funktioniert Batcha"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/batcha-share-trailer.webp",
+          "caption": {
+            "en": "Share your trailer everywhere",
+            "de": "Teile deinen Trailer überall"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/batcha-empowers.webp",
+          "caption": {
+            "en": "Who Batcha is for",
+            "de": "Für wen Batcha gemacht ist"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/batcha-how-to-download.webp",
+          "caption": {
+            "en": "How to install the app",
+            "de": "So installierst du die App"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/batcha-carousel-game-changer.webp",
+          "caption": {
+            "en": "Carousel: Batcha changes the game",
+            "de": "Karussell: Batcha changes the game"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/batcha-carousel-what-to-create.webp",
+          "caption": {
+            "en": "Carousel: what creators can offer",
+            "de": "Karussell: was Creator anbieten können"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/batcha-tips-backers.webp",
+          "caption": {
+            "en": "Story: tips for backers",
+            "de": "Story: Tipps für Unterstützer"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/batcha-story-how-it-works.webp",
+          "caption": {
+            "en": "Story: how it works",
+            "de": "Story: so funktioniert es"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/batcha-story-raise-funds.webp",
+          "caption": {
+            "en": "Story: raise funds",
+            "de": "Story: Geld sammeln"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/batcha-story-get-paid.webp",
+          "caption": {
+            "en": "Story: get paid",
+            "de": "Story: Auszahlung"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/batcha-stories-tips-creators.webp",
+          "caption": {
+            "en": "Story series: tips for creators",
+            "de": "Story-Serie: Tipps für Creator"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/batcha-what-is-batcha.mp4",
+          "caption": {
+            "en": "Video: what is Batcha?",
+            "de": "Video: Was ist Batcha?"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/batcha-co-creators.mp4",
+          "caption": {
+            "en": "Video: fans become co-creators",
+            "de": "Video: Fans werden Mitgestalter"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/batcha-your-vote.mp4",
+          "caption": {
+            "en": "Video: your vote matters",
+            "de": "Video: Deine Stimme zählt"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/batcha-upload-final-video.mp4",
+          "caption": {
+            "en": "Video: upload the final video",
+            "de": "Video: das fertige Video hochladen"
+          },
+          "wide": false
+        }
+      ]
+    },
+    {
+      "title": {
         "en": "Restore — Branding",
         "de": "Restore — Branding"
       },
