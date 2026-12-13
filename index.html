@@ -178,7 +178,7 @@ body.cursor-hide .cursor{opacity:0}
 .hero-intro{font-size:clamp(17px,1.3vw,19.5px);line-height:1.6;color:var(--ink-2);max-width:42ch;margin-top:16px}
 .hero-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:30px}
 .hero-cards{position:absolute;inset:0;z-index:1;pointer-events:none}
-.hc{position:absolute;left:var(--x);top:var(--y);width:calc(clamp(130px,14vw,250px)*var(--s,1));opacity:0}
+.hc{position:absolute;left:var(--x);top:var(--y);width:calc(clamp(150px,17vw,310px)*var(--s,1));opacity:0}
 .hero.in .hc{opacity:1}
 .hc-p{will-change:transform}
 .hc-f{animation:flt var(--fd,6s) ease-in-out var(--fdl,0s) infinite}
@@ -1201,7 +1201,8 @@ function renderLang(){
 /* ================= HERO CARDS ================= */
 // x%, y%, rotation, depth, size  ·  [x%, y%, rotation] on phones (null = hidden on phones)
 const HC_POS = [
- [17,31,-8,.7,1.05,[12,84,-8]],[21,71,-5,1,1.12,[37,95,-3]],[79,71,5,1,1.12,[63,95,3]],[83,31,8,.7,1.05,[88,84,8]]];
+ [20,23,-8,.6,1,[12,84,-8]],[11,53,-4,1,1.08,null],[21,84,-6,.85,1.04,[37,95,-3]],
+ [79,84,6,.85,1.04,[63,95,3]],[89,53,4,1,1.08,null],[80,23,8,.6,1,[88,84,8]]];
 const heroEl = $('hero'), heroC = $('heroC'), heroCards = $('heroCards'), glow = $('glow');
 let HCS = [];
 function buildHeroCards(){
