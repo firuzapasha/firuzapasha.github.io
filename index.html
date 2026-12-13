@@ -1129,7 +1129,7 @@ function renderLang(){
   $('brandsLabel').style.display = names.length && tr(H.clients_label) ? '' : 'none';
   // selected work
   $('workLabel').textContent = tr(H.work_label); split($('workHeading'), tr(H.work_heading));
-  const feat = PROJECTS.filter(p=>p.featured);
+  const feat = PROJECTS.filter(p=>p.featured).slice(0,5);
   $('feat').innerHTML = feat.map((p,j)=>card(p,j,'rv')).join('');
   $('selected').style.display = feat.length ? '' : 'none';
   // about

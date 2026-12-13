@@ -798,10 +798,12 @@ function viewProjects(){
   const P = DATA.projects, items = P.items;
   const counts = { all: items.length, published: items.filter(p=>p.status!=='archived').length, featured: items.filter(p=>p.featured && p.status!=='archived').length, archived: items.filter(p=>p.status==='archived').length };
   const filt = h('div',{class:'seg'}, [['all','All'],['published','Published'],['featured','On home page'],['archived','Archived']].map(([v,l])=>h('button',{class: projFilter===v?'on':'', onclick:()=>{ projFilter=v; render() }}, `${l} · ${counts[v]}`)));
+  const homeNote = counts.featured>5 ? h('p',{class:'hint', style:{margin:'8px 0 0'}}, `The home page shows the first 5 of your ${counts.featured} “Home page” projects, in the order of this list. Use “Reorder” to move a project higher.`) : null;
   const bar = h('div',{class:'pbar'}, filt, h('span',{class:'sp'}),
     h('button',{class:'btn btn-line btn-sm', onclick:()=>{ reorderMode=!reorderMode; render() }}, ic('sort'), reorderMode?'Done':'Reorder'),
     h('button',{class:'btn btn-dark btn-sm', onclick:newProject}, ic('plus'), 'New project'));
-  const out = [h('p',{class:'intro'}, 'Click a project to edit it. Use the switch on each card to show or hide it on your home page. The order here is the order on your website.'), bar];
+  const out = [h('p',{class:'intro'}, 'Click a project to edit it. Use the switch on each card to show or hide it on your home page. The order here is the order on your website. The home page shows up to 5 projects.'), bar];
+  if (homeNote) out.push(homeNote);
   if (reorderMode){
     const rl = h('div',{class:'rlist'});
     let dragI = null;
