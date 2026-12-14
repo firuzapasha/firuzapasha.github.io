@@ -1690,31 +1690,6 @@
           "wide": false
         }
       ]
-    },
-    {
-      "title": {
-        "en": "Digital Brain Website",
-        "de": "Digital Brain Website"
-      },
-      "client": "Digital Brain",
-      "category": "web",
-      "status": "archived",
-      "featured": false,
-      "year": "",
-      "cover_image": "",
-      "cover_style": "web",
-      "cover_color": "lilac",
-      "cover_letter": "D",
-      "behance": "https://www.behance.net/gallery/129471153/Digital-Brain-Website",
-      "summary": {
-        "en": "Website design for Digital Brain.",
-        "de": "Website-Design für Digital Brain."
-      },
-      "body": {
-        "en": "",
-        "de": ""
-      },
-      "gallery": []
     }
   ],
   "page_title": {
