@@ -1693,31 +1693,6 @@
     },
     {
       "title": {
-        "en": "Carera Landing Page",
-        "de": "Carera Landingpage"
-      },
-      "client": "Carera",
-      "category": "web",
-      "status": "published",
-      "featured": false,
-      "year": "",
-      "cover_image": "",
-      "cover_style": "web",
-      "cover_color": "blush",
-      "cover_letter": "C",
-      "behance": "https://www.behance.net/gallery/130298723/Carera-landing-page",
-      "summary": {
-        "en": "A landing page for Carera.",
-        "de": "Eine Landingpage für Carera."
-      },
-      "body": {
-        "en": "",
-        "de": ""
-      },
-      "gallery": []
-    },
-    {
-      "title": {
         "en": "Digital Brain Website",
         "de": "Digital Brain Website"
       },
