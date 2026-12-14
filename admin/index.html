@@ -517,9 +517,11 @@ async function loadAll(){
   // restore an unsaved draft from this browser, if any
   try {
     const d = JSON.parse(localStorage.getItem(DRAFT_KEY)||'null');
-    if (d && d.repo===REPO && FILES.some(n=>d.data[n] && JSON.stringify(d.data[n])!==ORIG[n])){
+    if (d && !d.base){ localStorage.removeItem(DRAFT_KEY); }   // drafts saved before the merge fix can't be merged safely
+    else if (d && d.repo===REPO && FILES.some(n=>d.data[n] && JSON.stringify(d.data[n])!==ORIG[n])){
       const ok = await confirmBox('Restore unsaved changes?', 'You have changes from '+new Date(d.at).toLocaleString()+' that were never published.', 'Restore', false);
-      if (ok) FILES.forEach(n=>{ if(d.data[n]) DATA[n]=d.data[n] }); else localStorage.removeItem(DRAFT_KEY);
+      // merge the draft with what is on the site now, so newer changes made elsewhere are kept
+      if (ok) FILES.forEach(n=>{ if(d.data[n]) DATA[n] = (d.base[n] && d.base[n]!==ORIG[n]) ? mergeFile(n, JSON.parse(d.base[n]), d.data[n], JSON.parse(ORIG[n])) : d.data[n] }); else localStorage.removeItem(DRAFT_KEY);
     }
   } catch(e){}
 }
@@ -701,7 +703,7 @@ let draftTimer;
 function changed(){
   updateSaveBar();
   clearTimeout(draftTimer);
-  draftTimer = setTimeout(()=>{ try{ localStorage.setItem(DRAFT_KEY, JSON.stringify({repo:REPO, at:Date.now(), data:DATA})) }catch(e){} }, 600);
+  draftTimer = setTimeout(()=>{ try{ localStorage.setItem(DRAFT_KEY, JSON.stringify({repo:REPO, at:Date.now(), data:DATA, base:ORIG})) }catch(e){} }, 600);
 }
 function updateSaveBar(){
   const bar = $('#savebar'); if (!bar) return;
