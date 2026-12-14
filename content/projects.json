@@ -1818,22 +1818,22 @@
     },
     {
       "title": {
-        "en": "East Park Premium Suites",
-        "de": "East Park Premium Suites"
+        "en": "Carera Landing Page",
+        "de": "Carera Landingpage"
       },
-      "client": "Website",
+      "client": "Carera",
       "category": "web",
       "status": "published",
       "featured": false,
       "year": "",
       "cover_image": "",
       "cover_style": "web",
-      "cover_color": "sand",
-      "cover_letter": "E",
-      "behance": "https://www.behance.net/gallery/129934695/East-Park-Premium-Suites-Website-design",
+      "cover_color": "blush",
+      "cover_letter": "C",
+      "behance": "https://www.behance.net/gallery/130298723/Carera-landing-page",
       "summary": {
-        "en": "Website design for East Park Premium Suites.",
-        "de": "Website-Design für East Park Premium Suites."
+        "en": "A landing page for Carera.",
+        "de": "Eine Landingpage für Carera."
       },
       "body": {
         "en": "",
