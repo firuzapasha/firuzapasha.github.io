@@ -817,153 +817,209 @@
     },
     {
       "title": {
-        "en": "Restore — Branding",
-        "de": "Restore — Branding"
+        "en": "Restore — Restaurant Visual Identity",
+        "de": "Restore — Visuelle Identität für ein Restaurant"
       },
       "client": "Restore",
       "category": "brand",
       "status": "published",
       "featured": true,
       "year": "2023",
-      "cover_image": "/images/uploads/restore-bag.webp",
+      "cover_image": "/images/uploads/restore-cs-cover.webp",
       "cover_style": "brand",
       "cover_color": "sage",
       "cover_letter": "R",
       "behance": "https://www.behance.net/gallery/175439987/Restore-Branding",
       "summary": {
-        "en": "Restore is a restaurant serving national Azerbaijani cuisine. I created its brand identity: a hand-written logo, an ornament inspired by *Azerbaijani carpets*, and a warm green-and-gold system used on everything from menus to takeaway cups.",
-        "de": "Restore ist ein Restaurant mit nationaler aserbaidschanischer Küche. Ich habe die Markenidentität entwickelt: ein handgeschriebenes Logo, ein Ornament, inspiriert von *aserbaidschanischen Teppichen*, und ein warmes Grün-Gold-System für alles von der Speisekarte bis zum Coffee-to-go-Becher."
+        "en": "Restore serves traditional Azerbaijani food, from kebabs and rice pilaf to slow-cooked stews. I designed its logo and visual identity: a handwritten name and *a pattern of small hearts*, carried from the street sign to the table and the takeaway bag.",
+        "de": "Restore serviert traditionelle aserbaidschanische Küche – von Kebab und Reis-Pilaw bis zu langsam geschmorten Eintöpfen. Ich habe das Logo und die visuelle Identität gestaltet: einen handgeschriebenen Namen und *ein Muster aus kleinen Herzen*, vom Schild an der Straße bis zum Tisch und zur Take-away-Tüte."
       },
       "body": {
-        "en": "### The brief\n\nA logo and brand identity that feel modern and reflect national values, with elegant colours.\n\n### What I did\n\n- **Logo:** a flowing script wordmark with the tagline \"milli dad\", which means \"national taste\".\n- **Ornament:** a stitch-like pattern drawn from Azerbaijani carpets and built from hearts, standing for care, national roots and craft.\n- **Colours and type:** deep green and warm gold with two greys, and a modern sans-serif paired with an elegant serif.\n- **Applications:** storefront sign, menu, business cards, staff uniforms, napkin rings, takeaway bags, cups, sugar sticks and packaging, plus an animated version of the ornament.\n- **Copy with warmth:** the menu cover reads \"İçinde sevgi var…\" (\"There's love inside…\").\n\n**Tools:** Illustrator, Photoshop, InDesign, After Effects",
-        "de": "### Die Aufgabe\n\nEin Logo und eine Markenidentität, die modern wirken und nationale Werte widerspiegeln, mit eleganten Farben.\n\n### Meine Arbeit\n\n- **Logo:** eine schwungvolle Schreibschrift-Wortmarke mit dem Zusatz „milli dad“, was „nationaler Geschmack“ bedeutet.\n- **Ornament:** ein Muster wie gestickt, abgeleitet von aserbaidschanischen Teppichen und aus Herzen aufgebaut – für Fürsorge, nationale Wurzeln und Handwerk.\n- **Farben und Schrift:** tiefes Grün und warmes Gold mit zwei Grautönen, dazu eine moderne Sans-Serif und eine elegante Serifenschrift.\n- **Anwendungen:** Fassadenschild, Speisekarte, Visitenkarten, Uniformen, Serviettenringe, Tragetaschen, Becher, Zuckersticks und Verpackungen, dazu eine animierte Version des Ornaments.\n- **Texte mit Wärme:** Auf der Speisekarte steht „İçinde sevgi var…“ („Da steckt Liebe drin…“).\n\n**Tools:** Illustrator, Photoshop, InDesign, After Effects"
+        "en": "### The brief\n\nThe client wanted a modern logo and identity that reflect national values, in elegant colours. I wanted guests to feel welcome before the first dish arrived.\n\n### The idea\n\nThe sweeping R and the long crossbar of the t give the name the rhythm of a signature, with \"milli dad\" (\"national taste\") tucked underneath. The ornament, built on a square grid from four hearts, takes the stitched texture of Azerbaijani carpets.\n\n### What I designed\n\n- **Logo:** the handwritten wordmark with clear space, colour variations and usage rules.\n- **Colour and type:** deep green and warm yellow with two greys, and two typefaces.\n- **Brand elements:** the heart motif as a border, an all-over pattern and an animation.\n- **Applications:** business cards, letterhead and folder, menus, staff shirts, sugar sticks, wet wipes, takeaway pack, bag and cup, a storefront and a hanging sign.\n- **Copy with warmth:** the menu cover reads \"İçində sevgi var…\" (\"There's love inside…\").\n\n**Role:** Logo design, visual identity, brand elements\n**Tools:** Illustrator, Photoshop, InDesign, After Effects",
+        "de": "### Das Briefing\n\nDer Kunde wünschte sich ein modernes Logo und eine Identität, die nationale Werte widerspiegeln, in eleganten Farben. Mein Ziel: Die Gäste sollten sich willkommen fühlen, noch bevor das erste Gericht kommt.\n\n### Die Idee\n\nDas schwungvolle R und der lange Querstrich des t geben dem Namen den Rhythmus einer Unterschrift, darunter steht „milli dad“ („nationaler Geschmack“). Das Ornament entsteht auf einem quadratischen Raster aus vier Herzen und übernimmt die gestickte Textur aserbaidschanischer Teppiche.\n\n### Was ich gestaltet habe\n\n- **Logo:** die handgeschriebene Wortmarke mit Schutzraum, Farbvarianten und Anwendungsregeln.\n- **Farbe und Schrift:** tiefes Grün und warmes Gelb mit zwei Grautönen sowie zwei Schriften.\n- **Markenelemente:** das Herz-Motiv als Bordüre, als Flächenmuster und als Animation.\n- **Anwendungen:** Visitenkarten, Briefpapier und Mappe, Speisekarten, Team-Shirts, Zuckersticks, Feuchttücher, Take-away-Verpackung, Tüte und Becher, Fassade und Hängeschild.\n- **Texte mit Wärme:** Auf dem Speisekarten-Cover steht „İçində sevgi var…“ („Da steckt Liebe drin…“).\n\n**Rolle:** Logodesign, visuelle Identität, Markenelemente\n**Tools:** Illustrator, Photoshop, InDesign, After Effects"
       },
       "gallery": [
         {
-          "image": "/images/uploads/restore-logo.webp",
+          "image": "/images/uploads/restore-cs-01.webp",
           "caption": {
-            "en": "Logo with the tagline \"milli dad\"",
-            "de": "Logo mit dem Zusatz „milli dad“"
+            "en": "Restore: Azerbaijani restaurant",
+            "de": "Restore: aserbaidschanisches Restaurant"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-hero.webp",
+          "image": "/images/uploads/restore-cs-02.webp",
           "caption": {
-            "en": "The logo in the restaurant",
-            "de": "Das Logo im Restaurant"
+            "en": "About the project and the design brief",
+            "de": "Über das Projekt und das Design-Briefing"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-ornament.webp",
+          "image": "/images/uploads/restore-cs-03.webp",
           "caption": {
-            "en": "Ornament inspired by Azerbaijani carpets",
-            "de": "Ornament nach aserbaidschanischen Teppichen"
+            "en": "The logo on the storefront",
+            "de": "Das Logo an der Fassade"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-typography.webp",
+          "image": "/images/uploads/restore-cs-04.webp",
           "caption": {
-            "en": "Brand typefaces",
-            "de": "Markenschriften"
+            "en": "A signature: the wordmark",
+            "de": "Eine Signatur: die Wortmarke"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-colours.webp",
+          "image": "/images/uploads/restore-cs-05.webp",
           "caption": {
-            "en": "Colour palette",
-            "de": "Farbpalette"
+            "en": "Logo construction and clear space",
+            "de": "Logo-Konstruktion und Schutzraum"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-storefront.webp",
+          "image": "/images/uploads/restore-cs-06.webp",
           "caption": {
-            "en": "Storefront sign",
-            "de": "Fassadenschild"
+            "en": "Logo variations on four backgrounds",
+            "de": "Logo-Varianten auf vier Hintergründen"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-menu.webp",
+          "image": "/images/uploads/restore-cs-07.webp",
           "caption": {
-            "en": "Menu",
-            "de": "Speisekarte"
+            "en": "Logo usage: what to avoid",
+            "de": "Logo-Anwendung: was zu vermeiden ist"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-napkin-ring.webp",
+          "image": "/images/uploads/restore-cs-08.webp",
           "caption": {
-            "en": "Napkin ring",
-            "de": "Serviettenring"
+            "en": "The palette",
+            "de": "Die Farbpalette"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-uniform.webp",
+          "image": "/images/uploads/restore-cs-09.webp",
           "caption": {
-            "en": "Staff uniform",
-            "de": "Uniform für das Team"
+            "en": "Primary and secondary typefaces",
+            "de": "Primär- und Sekundärschrift"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-business-cards.webp",
+          "image": "/images/uploads/restore-cs-10.webp",
+          "caption": {
+            "en": "Four hearts, one motif",
+            "de": "Vier Herzen, ein Motiv"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/restore-cs-11.webp",
+          "caption": {
+            "en": "Pattern and motion",
+            "de": "Muster und Bewegung"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/restore-cs-heart-motif.mp4",
+          "caption": {
+            "en": "The heart motif in motion",
+            "de": "Das Herz-Motiv in Bewegung"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/restore-cs-12.webp",
           "caption": {
             "en": "Business cards",
             "de": "Visitenkarten"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-bag.webp",
+          "image": "/images/uploads/restore-cs-13.webp",
           "caption": {
-            "en": "Takeaway bag",
-            "de": "Tragetasche"
+            "en": "Letterhead and folder",
+            "de": "Briefpapier und Mappe"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-cup.webp",
+          "image": "/images/uploads/restore-cs-14.webp",
           "caption": {
-            "en": "Coffee cup",
-            "de": "Kaffeebecher"
+            "en": "Menu cover",
+            "de": "Speisekarten-Cover"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-takeaway-pack.webp",
+          "image": "/images/uploads/restore-cs-15.webp",
+          "caption": {
+            "en": "Breakfast menu",
+            "de": "Frühstückskarte"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/restore-cs-16.webp",
+          "caption": {
+            "en": "Staff shirts",
+            "de": "Team-Shirts"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/restore-cs-17.webp",
+          "caption": {
+            "en": "The language of the restaurant",
+            "de": "Die Sprache des Restaurants"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/restore-cs-18.webp",
+          "caption": {
+            "en": "Sugar sticks and wet wipe pack",
+            "de": "Zuckersticks und Feuchttuch-Verpackung"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/restore-cs-19.webp",
           "caption": {
             "en": "Takeaway pack",
             "de": "Take-away-Verpackung"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-sugar-sticks.webp",
+          "image": "/images/uploads/restore-cs-20.webp",
           "caption": {
-            "en": "Sugar sticks",
-            "de": "Zuckersticks"
+            "en": "Takeaway bag and coffee cup",
+            "de": "Tragetasche und Kaffeebecher"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-packaging.webp",
+          "image": "/images/uploads/restore-cs-21.webp",
           "caption": {
-            "en": "Wet wipe pack",
-            "de": "Feuchttuch-Verpackung"
+            "en": "Hanging sign",
+            "de": "Hängeschild"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/restore-ornament-animation.mp4",
+          "image": "/images/uploads/restore-cs-22.webp",
           "caption": {
-            "en": "Animated ornament",
-            "de": "Animiertes Ornament"
+            "en": "Restore",
+            "de": "Restore"
           },
           "wide": true
         }

@@ -1301,8 +1301,9 @@ function renderProject(p){
   $('pjSum').innerHTML = rich(tr(p.summary)); $('pjSum').style.display = tr(p.summary) ? '' : 'none';
   $('pjBody').innerHTML = md(tr(p.body));
   const g0 = (p.gallery||[]).filter(g=>g.image);
-  gal = g0.filter(g=>!isVid(g.image)).concat(g0.filter(g=>isVid(g.image)));
-  const v1 = gal.findIndex(g=>isVid(g.image));
+  const loose = g=>isVid(g.image)&&!g.wide; // small videos are grouped at the end; wide ones keep their place in the story
+  gal = g0.filter(g=>!loose(g)).concat(g0.filter(loose));
+  const v1 = gal.findIndex(loose);
   $('pjGallery').innerHTML = gal.map((g,i)=>`<figure class="rv ${g.wide?'wide':''} ${i===v1&&i>0?'vfirst':''}"><div class="gimg" data-g="${i}">${media(g.image, tr(g.caption))}</div>${tr(g.caption)?`<figcaption>${esc(tr(g.caption))}</figcaption>`:''}</figure>`).join('');
   const k = PROJECTS.indexOf(p), nx = PROJECTS[(k+1)%PROJECTS.length];
   $('pjNext').href = '#p-'+nx._slug; $('pjNext').querySelector('b').textContent = tr(nx.title);
