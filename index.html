@@ -542,6 +542,12 @@ body.r-work #view-work,body.r-project #view-project{display:block}
 .pj-cover.drawn{background:var(--bg)}
 .pj-cover.drawn .cv{inset:0 auto;left:50%;transform:translateX(-50%);height:100%;width:auto;aspect-ratio:4/3}
 @media (max-width:820px){.pj-cover{aspect-ratio:4/3.4}.pj-cover.drawn .cv{inset:0;transform:none;width:100%;left:0}}
+/* real cover images: show the whole picture on the project page, never cropped */
+.pj-cover.full{aspect-ratio:auto}
+.pj-cover.full .cv{position:relative;inset:auto;container-type:normal;height:auto}
+.pj-cover.full{background:none;border-radius:0;overflow:visible}
+.pj-cover.full .cv{background:none;overflow:visible}
+.pj-cover.full .cv img,.pj-cover.full .cv video{position:static;display:block;width:auto;max-width:100%;height:auto;max-height:88vh;margin:0 auto;border-radius:var(--r)}
 .pj-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:clamp(30px,6vw,100px);margin-top:clamp(40px,6vw,90px)}
 .pj-side{display:flex;flex-direction:column;gap:22px;align-self:start;position:sticky;top:100px}
 .pj-side dl{border-top:1px solid var(--line)}
@@ -717,6 +723,7 @@ body.r-work #view-work,body.r-project #view-project{display:block}
 .cv .swatches i{width:3.5cqw}
 .cv video,.gimg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .cv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cv img,.cv video{object-position:var(--op,center)}
 
 @media (prefers-reduced-motion:reduce){
   .rv,.sp .ch,.card.rv .media,.card.rv .meta,.card.rv .media .cv,.ph-img,.ph-img img,.sticker{transition:none!important;opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important;scale:1!important;translate:none!important}
@@ -1030,7 +1037,7 @@ function split(el, s){
 
 /* ================= COVERS & CARDS ================= */
 const cover = p => {
-  if (p.cover_image) return `<div class="cv">${media(p.cover_image)}</div>`;
+  if (p.cover_image) return `<div class="cv"${p.cover_pos&&p.cover_pos!=='center'?` style="--op:${esc(p.cover_pos)}"`:''}>${media(p.cover_image)}</div>`;
   const tc = 'cv t-'+(p.cover_color||'sand'), g = esc((p.cover_letter||tr(p.title)[0]||'•').slice(0,2)), cl = esc(p.client||'');
   switch(p.cover_style){
    case 'posters': return `<div class="${tc}"><div class="pp p1"><small>${cl}</small><div class="bars"><i></i><i></i><i style="width:60%"></i></div></div><div class="pp p2"><small>2 / 3</small><span class="big">${g}</span></div><div class="pp p3"><b>${g}.</b><small>${cl}</small><span class="circ"></span></div></div>`;
@@ -1285,8 +1292,8 @@ function renderProject(p){
   currentProject = p;
   $('pjTop').innerHTML = [catName(p.category), p.client, p.year].filter(Boolean).map(x=>`<span class="tag">${esc(x)}</span>`).join('');
   split($('pjTitle'), tr(p.title)); $('pjTitle').classList.add('in');
-  const pc=$('pjCover'); pc.innerHTML = cover(p);
-  pc.classList.remove('drawn'); [...pc.classList].filter(c=>/^t-/.test(c)).forEach(c=>pc.classList.remove(c));
+  const pc=$('pjCover'); pc.innerHTML = cover(p).replace(' loading="lazy"',' fetchpriority="high"');
+  pc.classList.remove('drawn','full'); if(p.cover_image) pc.classList.add('full'); [...pc.classList].filter(c=>/^t-/.test(c)).forEach(c=>pc.classList.remove(c));
   if(!p.cover_image){ pc.classList.add('drawn','t-'+(p.cover_color||'sand')) }
   $('pjMeta').innerHTML = [[ui('client'),p.client],[ui('category'),catName(p.category)],[ui('year'),p.year]].filter(r=>r[1]).map(r=>`<div><dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd></div>`).join('');
   $('pjBehance').style.display = p.behance ? '' : 'none'; if(p.behance) $('pjBehance').href = p.behance;

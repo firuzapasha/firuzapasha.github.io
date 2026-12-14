@@ -415,6 +415,7 @@ textarea.inp.mdta{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-s
 .cv .br .bar{height:4.5cqw}
 .cv .swatches i{width:3.5cqw}
 
+.cv img,.cv video{object-position:var(--op,center)}
 </style>
 </head>
 <body>
@@ -608,7 +609,7 @@ function pickFiles(multiple, accept='image/*'){
 
 /* ================== COVERS (same as website) ================== */
 function cover(p){
-  if (p.cover_image) return `<div class="cv">${mediaHTML(p.cover_image)}</div>`;
+  if (p.cover_image) return `<div class="cv"${p.cover_pos&&p.cover_pos!=='center'?` style="--op:${p.cover_pos}"`:''}>${mediaHTML(p.cover_image)}</div>`;
   const tc = 'cv t-'+(p.cover_color||'sand'), g = esc((p.cover_letter||tr(p.title)[0]||'•').slice(0,2)), cl = esc(p.client||'');
   switch(p.cover_style){
    case 'posters': return `<div class="${tc}"><div class="pp p1"><small>${cl}</small><div class="bars"><i></i><i></i><i style="width:60%"></i></div></div><div class="pp p2"><small>2 / 3</small><span class="big">${g}</span></div><div class="pp p3"><b>${g}.</b><small>${cl}</small><span class="circ"></span></div></div>`;
@@ -691,7 +692,7 @@ function F(def, obj){
   }
   else if (type==='select'){
     const seg = h('div',{class:'seg '+(def.segClass||'')});
-    const paint = () => seg.querySelectorAll('button').forEach(b=>b.classList.toggle('on', b.dataset.v===String(obj[key])));
+    const paint = () => seg.querySelectorAll('button').forEach(b=>b.classList.toggle('on', b.dataset.v===String(obj[key] ?? def.dflt ?? '')));
     def.options.forEach(([v,l])=>seg.append(h('button',{type:'button','data-v':v, onclick:()=>{ obj[key]=v; paint(); changed(); def.onchange && def.onchange(); }}, l)));
     paint(); wrap.append(label(def.label), seg);
   }
@@ -914,9 +915,11 @@ function viewProject(i){
   const paintSw = () => { sw.innerHTML=''; COLORS.forEach(([v,c])=>sw.append(h('button',{type:'button', title:v, class:(p.cover_color||'sand')===v?'on':'', style:{background:c}, onclick:()=>{ p.cover_color=v; paintSw(); paintStyles(); refreshHead(); changed(); }}))); };
   paintStyles(); paintSw();
   drawn.append(h('div',{class:'lbl'},'Or use a drawn cover'), stylesBox, h('div',{class:'lbl', style:{marginTop:'6px'}},'Colour'), sw, h('div',{style:{maxWidth:'200px', marginTop:'6px'}}, F({key:'cover_letter', label:'Letter on the cover', ph:'e.g. R', onchange:()=>{ paintStyles(); refreshHead(); }}, p)));
+  const posBox = h('div',{class:p.cover_image?'':'hidden'}, F({key:'cover_pos', label:'Which part to keep in the small 4:3 cards', type:'select', dflt:'center', options:[['top','Top'],['center','Middle'],['bottom','Bottom']], onchange:()=>{ refreshHead(); }}, p), h('p',{class:'hint'},'On the project page the whole picture is always shown. Only the small cards are cut to 4:3 — choose which part stays visible.'));
   const coverPanel = panel('Cover', 'Shown on the project card and at the top of the project page', [
     coverBig,
-    F({key:'cover_image', label:'Cover image or video', type:'image', video:true, ar:'4/3', hint:'Use 4:3 (e.g. 1600 × 1200 px). Big images are resized automatically. Videos: MP4, short loop, under 40 MB.', onchange:()=>{ drawn.classList.toggle('hidden', !!p.cover_image); refreshHead(); }}, p),
+    F({key:'cover_image', label:'Cover image or video', type:'image', video:true, ar:'4/3', hint:'Use 4:3 (e.g. 1600 × 1200 px). Big images are resized automatically. Videos: MP4, short loop, under 40 MB.', onchange:()=>{ drawn.classList.toggle('hidden', !!p.cover_image); posBox.classList.toggle('hidden', !p.cover_image); refreshHead(); }}, p),
+    posBox,
     drawn,
   ]);
   const story = panel('Text', 'What visitors read on the project page', [
