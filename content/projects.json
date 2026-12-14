@@ -1743,22 +1743,22 @@
     },
     {
       "title": {
-        "en": "Social Media Posters — Motion",
-        "de": "Social-Media-Poster — Motion"
+        "en": "Social Media Posters",
+        "de": "Social-Media-Poster"
       },
-      "client": "Motion",
-      "category": "motion",
+      "client": "Unibank",
+      "category": "social",
       "status": "published",
       "featured": false,
       "year": "",
       "cover_image": "",
-      "cover_style": "motion",
+      "cover_style": "posters",
       "cover_color": "ink",
-      "cover_letter": "M",
-      "behance": "https://www.behance.net/gallery/175061329/Social-Media-Posters-Motion",
+      "cover_letter": "U",
+      "behance": "https://www.behance.net/gallery/164600263/Unibank-Social-Media-Posters",
       "summary": {
-        "en": "Animated social media posters.",
-        "de": "Animierte Social-Media-Poster."
+        "en": "Social media posters for Unibank.",
+        "de": "Social-Media-Poster für Unibank."
       },
       "body": {
         "en": "",
