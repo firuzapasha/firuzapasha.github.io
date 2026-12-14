@@ -162,6 +162,14 @@
     "nextProject": {
       "en": "Next project",
       "de": "Nächstes Projekt"
+    },
+    "thanks": {
+      "en": "Thanks for watching.",
+      "de": "Danke fürs Anschauen."
+    },
+    "thanksSub": {
+      "en": "Like what you see? Let’s work together.",
+      "de": "Gefällt dir meine Arbeit? Lass uns zusammenarbeiten."
     }
   }
 }
