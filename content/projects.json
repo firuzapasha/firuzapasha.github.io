@@ -155,7 +155,7 @@
       "client": "Nexus Adv",
       "category": "social",
       "status": "published",
-      "featured": true,
+      "featured": false,
       "year": "2025–2026",
       "cover_image": "/images/uploads/nexus-cover.webp",
       "cover_style": "posters",
