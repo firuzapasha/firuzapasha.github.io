@@ -263,7 +263,7 @@
       "status": "published",
       "featured": true,
       "year": "2025",
-      "cover_image": "/images/uploads/reels-cover.webp",
+      "cover_image": "/images/uploads/3d-reels-mxn6r7lm.webp",
       "cover_style": "motion",
       "cover_color": "ink",
       "cover_letter": "3D",
@@ -357,7 +357,8 @@
           },
           "wide": false
         }
-      ]
+      ],
+      "cover_pos": "center"
     },
     {
       "title": {
