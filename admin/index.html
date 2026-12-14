@@ -524,6 +524,64 @@ async function loadAll(){
   } catch(e){}
 }
 const changedFiles = () => FILES.filter(n => JSON.stringify(DATA[n]) !== ORIG[n]);
+/* ===== 3-way merge: keeps changes made elsewhere (e.g. by Claude) since this page was opened ===== */
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+const isObj = v => v && typeof v === 'object' && !Array.isArray(v);
+function merge3(base, mine, remote){
+  if (same(mine, base)) return remote === undefined ? mine : remote;
+  if (same(remote, base) || same(mine, remote)) return mine;
+  if (isObj(base) && isObj(mine) && isObj(remote)){
+    const out = {};
+    new Set([...Object.keys(mine), ...Object.keys(remote)]).forEach(k => {
+      if (!(k in mine) && same(remote[k], base[k])) return;            // I deleted it, nobody else touched it
+      if (!(k in remote) && same(mine[k], base[k])) return;            // removed elsewhere, untouched here
+      const v = merge3(base[k], mine[k], remote[k]);
+      if (v !== undefined) out[k] = v;
+    });
+    return out;
+  }
+  return mine;                                                          // real conflict on one value: my edit wins
+}
+const itemKey = it => (it && it.client || '') + '|' + (it && it.title && it.title.en || '');
+function findItem(list, it, used){
+  if (!it) return -1;
+  let i = list.findIndex((x, j) => !used.has(j) && itemKey(x) === itemKey(it));
+  if (i >= 0) return i;
+  const sameClient = list.map((x, j) => j).filter(j => !used.has(j) && (list[j].client || '') === (it.client || ''));
+  if (sameClient.length === 1) return sameClient[0];
+  const first = g => g && g[0] && g[0].image;
+  i = list.findIndex((x, j) => !used.has(j) && (x.client || '') === (it.client || '') && (x.cover_image === it.cover_image || (first(x.gallery) && first(x.gallery) === first(it.gallery))));
+  return i;
+}
+function mergeItems(base, mine, remote){
+  const out = [], usedB = new Set(), usedR = new Set();
+  for (const m of mine){
+    const bi = findItem(base, m, usedB);
+    if (bi < 0){ out.push(m); continue; }                               // new project added here
+    usedB.add(bi);
+    const b = base[bi];
+    let ri = findItem(remote, b, usedR); if (ri < 0) ri = findItem(remote, m, usedR);
+    if (ri < 0){ if (!same(m, b)) out.push(m); continue; }              // deleted elsewhere: keep only if edited here
+    usedR.add(ri);
+    out.push(merge3(b, m, remote[ri]));
+  }
+  remote.forEach((r, j) => {
+    if (usedR.has(j)) return;
+    const bj = findItem(base, r, new Set());
+    if (bj >= 0 && usedB.has(bj)) return;
+    if (bj >= 0 && same(base[bj], r)) return;                           // deleted here, unchanged elsewhere
+    out.push(r);                                                        // added elsewhere
+  });
+  return out;
+}
+function mergeFile(name, base, mine, remote){
+  if (name === 'projects' && isObj(base) && Array.isArray(mine.items) && Array.isArray(remote.items)){
+    const top = merge3(Object.assign({}, base, {items: null}), Object.assign({}, mine, {items: null}), Object.assign({}, remote, {items: null}));
+    top.items = mergeItems(base.items || [], mine.items, remote.items);
+    return top;
+  }
+  return merge3(base, mine, remote);
+}
 async function publish(){
   const files = changedFiles(); if (!files.length) return;
   const btn = $('#pubBtn'); btn.disabled = true; btn.innerHTML = '<span class="spin"></span> Publishing…';
@@ -531,6 +589,13 @@ async function publish(){
     const ref = await gh(`/repos/${REPO}/git/ref/heads/${BRANCH}`);
     const head = ref.object.sha;
     const base = await gh(`/repos/${REPO}/git/commits/${head}`);
+    // the site may have been updated since this page was opened: merge instead of overwriting
+    let merged = false;
+    for (const n of files){
+      const f = await gh(`/repos/${REPO}/contents/content/${n}.json?ref=${head}`);
+      const remote = JSON.parse(b64ToText(f.content));
+      if (JSON.stringify(remote) !== ORIG[n]){ DATA[n] = mergeFile(n, JSON.parse(ORIG[n]), DATA[n], remote); merged = true; }
+    }
     const all = JSON.stringify(DATA), tree = [], uploaded = [];
     for (const [path, blob] of Object.entries(PENDING)){
       if (!all.includes(path)) continue;
@@ -545,7 +610,8 @@ async function publish(){
     files.forEach(n => ORIG[n] = JSON.stringify(DATA[n]));
     uploaded.forEach(p => delete PENDING[p]);
     try{ localStorage.removeItem(DRAFT_KEY) }catch(e){}
-    toast('Published! Your site updates in about a minute.', 'ok', {href:SITE, label:'View site ↗'}, 7000);
+    if (merged) render();
+    toast(merged ? 'Published! Newer changes on the site were kept and merged with yours.' : 'Published! Your site updates in about a minute.', 'ok', {href:SITE, label:'View site ↗'}, 7000);
     watchLive(files);
   } catch(e){
     toast('Could not publish: ' + e.message + (e.status===401?' — your key may have expired. Sign out and sign in again.':''), 'err', null, 9000);
