@@ -1117,91 +1117,339 @@
     },
     {
       "title": {
-        "en": "Randevue — Branding & Merch",
-        "de": "Randevue — Branding & Merch"
+        "en": "Randevue — Logo & Visual Identity",
+        "de": "Randevue — Logo & visuelle Identität"
       },
       "client": "Randevue",
       "category": "brand",
       "status": "published",
       "featured": false,
       "year": "2025",
-      "cover_image": "/images/uploads/randevue-billboard.webp",
+      "cover_image": "/images/uploads/randevue-cover.webp",
       "cover_style": "brand",
       "cover_color": "lilac",
       "cover_letter": "R",
       "behance": "",
       "summary": {
-        "en": "Randevue is an appointment-booking app: \"Appointments. In your hand. On your time.\" I designed its logo and brand identity, then brought the playful hand characters to *billboards, merch and stationery*.",
-        "de": "Randevue ist eine App für Terminbuchungen: „Appointments. In your hand. On your time.“ Ich habe das Logo und die Markenidentität entworfen und die verspielten Hand-Figuren auf *Plakate, Merch und Geschäftsausstattung* gebracht."
+        "en": "Randevue is an app for booking all kinds of appointments. I designed its logo and visual identity around the moment you find an open slot and *tap to make it yours*.",
+        "de": "Randevue ist eine App, mit der man Termine aller Art bucht. Ich habe das Logo und die visuelle Identität rund um den Moment gestaltet, in dem du einen freien Termin findest und *ihn mit einem Tippen sicherst*."
       },
       "body": {
-        "en": "### What I did\n\n- **Logo:** the Randevue wordmark and the friendly hand symbol that the whole identity grows from.\n- **Outdoor:** a billboard with the app's promise and a QR code to download it.\n- **Merch:** a tote bag, keychain, stickers and enamel pins with the hand characters.\n- **Stationery:** business cards, letterhead, envelope and notebook.\n- **System:** deep purple with coral pink, friendly hand characters in many colours, and a bold wordmark.\n\n**Tools:** Illustrator, Photoshop",
-        "de": "### Meine Arbeit\n\n- **Logo:** die Randevue-Wortmarke und das freundliche Hand-Symbol, aus dem die ganze Identität entsteht.\n- **Außenwerbung:** eine Plakatwand mit dem Versprechen der App und einem QR-Code zum Download.\n- **Merch:** Tragetasche, Schlüsselanhänger, Sticker und Emaille-Pins mit den Hand-Figuren.\n- **Geschäftsausstattung:** Visitenkarten, Briefpapier, Umschlag und Notizbuch.\n- **System:** tiefes Lila mit Korallenrosa, freundliche Hand-Figuren in vielen Farben und eine kräftige Wortmarke.\n\n**Tools:** Illustrator, Photoshop"
+        "en": "### The challenge\n\nThe identity had to feel personal even on a small screen: a wordmark you can read at a glance, and a pink hand that gives the app a face you recognise on a phone, a business card or a billboard.\n\n### The process\n\nThe first brief asked for a quiet, premium look, so I opened with three minimal concepts. In the second round I widened the range to five directions, from a refined serif wordmark to an hourglass and a calendar icon, plus a character idea in two versions: flowers and hands. The client chose the hands.\n\n### The idea\n\nA tap on the screen became a smiling hand. The raised finger suggests the action, and the closed eyes and small smile give it a quiet expression. Seven more hands, each with its own gesture and personality, complete the family.\n\n### What I designed\n\n- **Logo:** the wordmark with its construction, clear space, minimum sizes, colour variations and rules for what to avoid.\n- **Colour and type:** five primary and five secondary colours, two typefaces and a five-level type hierarchy for print and digital.\n- **Illustration and icons:** eight hand characters and a selected set of outline interface icons.\n- **Applications:** app icon, profile images, email signature, business cards, letterhead, envelopes, notebook, tote, stickers, keychains, enamel pins, a photography style, campaign posters and outdoor posters.\n\n### The result\n\nThe client loved this concept, and it led to a second project with them.\n\n**Role:** Logo design, visual identity\n**Tools:** Illustrator, Photoshop",
+        "de": "### Die Herausforderung\n\nDie Identität sollte sich auch auf einem kleinen Bildschirm persönlich anfühlen: eine Wortmarke, die man auf einen Blick lesen kann, und eine rosa Hand, die der App ein Gesicht gibt – wiedererkennbar auf dem Smartphone, auf der Visitenkarte und auf der Plakatwand.\n\n### Der Prozess\n\nDas erste Briefing wünschte einen ruhigen, edlen Look, deshalb habe ich mit drei minimalistischen Konzepten begonnen. In der zweiten Runde habe ich das Spektrum auf fünf Richtungen erweitert – von einer eleganten Serifen-Wortmarke über eine Sanduhr bis zu einem Kalender-Icon – dazu eine Idee mit Figuren in zwei Versionen: Blumen und Hände. Der Kunde hat sich für die Hände entschieden.\n\n### Die Idee\n\nAus dem Tippen auf den Bildschirm wurde eine lächelnde Hand. Der erhobene Finger deutet die Aktion an, die geschlossenen Augen und das kleine Lächeln geben ihr einen ruhigen Ausdruck. Sieben weitere Hände mit eigener Geste und eigenem Charakter vervollständigen die Familie.\n\n### Was ich gestaltet habe\n\n- **Logo:** die Wortmarke mit Konstruktion, Schutzraum, Mindestgrößen, Farbvarianten und Regeln, was zu vermeiden ist.\n- **Farbe und Schrift:** fünf Primär- und fünf Sekundärfarben, zwei Schriften und eine Hierarchie mit fünf Stufen für Print und Digital.\n- **Illustration und Icons:** acht Hand-Figuren und ein ausgewähltes Set von Outline-Icons für die App.\n- **Anwendungen:** App-Icon, Profilbilder, E-Mail-Signatur, Visitenkarten, Briefpapier, Umschläge, Notizbuch, Tragetasche, Sticker, Schlüsselanhänger, Emaille-Pins, ein Fotografie-Stil, Kampagnenplakate und Außenwerbung.\n\n### Das Ergebnis\n\nDer Kunde war von diesem Konzept begeistert, und daraus entstand ein zweites Projekt mit ihm.\n\n**Rolle:** Logodesign, visuelle Identität\n**Tools:** Illustrator, Photoshop"
       },
       "gallery": [
         {
-          "image": "/images/uploads/randevue-billboard.webp",
+          "image": "/images/uploads/randevue-cs-01.webp",
           "caption": {
-            "en": "Billboard",
-            "de": "Plakatwand"
+            "en": "Randevue: appointment booking app",
+            "de": "Randevue: App für Terminbuchungen"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-02.webp",
+          "caption": {
+            "en": "About the project",
+            "de": "Über das Projekt"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-process-r1-brief.webp",
+          "caption": {
+            "en": "Round 1: the brief asked for a minimal, premium look",
+            "de": "Runde 1: Das Briefing wünschte einen minimalistischen, edlen Look"
           },
           "wide": false
         },
         {
-          "image": "/images/uploads/randevue-tote.webp",
+          "image": "/images/uploads/randevue-process-r1-concept-1.webp",
           "caption": {
-            "en": "Tote bag",
-            "de": "Tragetasche"
+            "en": "Round 1, concept 1: check mark, star and person",
+            "de": "Runde 1, Konzept 1: Häkchen, Stern und Person"
           },
           "wide": false
         },
         {
-          "image": "/images/uploads/randevue-keychain.webp",
+          "image": "/images/uploads/randevue-process-r1-concept-2.webp",
           "caption": {
-            "en": "Keychain",
-            "de": "Schlüsselanhänger"
+            "en": "Round 1, concept 2: a check mark in the V",
+            "de": "Runde 1, Konzept 2: ein Häkchen im V"
           },
           "wide": false
         },
         {
-          "image": "/images/uploads/randevue-stickers.webp",
+          "image": "/images/uploads/randevue-process-r1-concept-3.webp",
           "caption": {
-            "en": "Stickers",
-            "de": "Sticker"
+            "en": "Round 1, concept 3: two curves and a star",
+            "de": "Runde 1, Konzept 3: zwei Bögen und ein Stern"
           },
           "wide": false
         },
         {
-          "image": "/images/uploads/randevue-pins.webp",
+          "image": "/images/uploads/randevue-process-r2-concept-1.webp",
+          "caption": {
+            "en": "Round 2, concept 1: a refined serif wordmark",
+            "de": "Runde 2, Konzept 1: eine elegante Serifen-Wortmarke"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/randevue-process-r2-concept-3.webp",
+          "caption": {
+            "en": "Round 2, concept 3: shapes that form an R",
+            "de": "Runde 2, Konzept 3: Formen, die ein R bilden"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/randevue-process-r2-concept-4.webp",
+          "caption": {
+            "en": "Round 2, concept 4: an hourglass shape",
+            "de": "Runde 2, Konzept 4: eine Sanduhr-Form"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/randevue-process-r2-concept-5.webp",
+          "caption": {
+            "en": "Round 2, concept 5: a calendar with a star",
+            "de": "Runde 2, Konzept 5: ein Kalender mit Stern"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/randevue-process-r2-flowers.webp",
+          "caption": {
+            "en": "Round 2, concept 2, version 1: flower characters",
+            "de": "Runde 2, Konzept 2, Version 1: Blumen-Figuren"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/randevue-process-r2-flowers-icon.webp",
+          "caption": {
+            "en": "Version 1 as an app icon",
+            "de": "Version 1 als App-Icon"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/randevue-process-r2-hands.webp",
+          "caption": {
+            "en": "Round 2, concept 2, version 2: hand characters, the chosen direction",
+            "de": "Runde 2, Konzept 2, Version 2: Hand-Figuren, die gewählte Richtung"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/randevue-process-r2-hands-icon.webp",
+          "caption": {
+            "en": "Version 2 as an app icon",
+            "de": "Version 2 als App-Icon"
+          },
+          "wide": false
+        },
+        {
+          "image": "/images/uploads/randevue-cs-03.webp",
+          "caption": {
+            "en": "It starts with a tap",
+            "de": "Alles beginnt mit einem Tippen"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-04.webp",
+          "caption": {
+            "en": "The wordmark and its construction",
+            "de": "Die Wortmarke und ihre Konstruktion"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-05.webp",
+          "caption": {
+            "en": "Clear space and minimum size",
+            "de": "Schutzraum und Mindestgröße"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-06.webp",
+          "caption": {
+            "en": "Logo variations and what to avoid",
+            "de": "Logo-Varianten und was zu vermeiden ist"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-07.webp",
+          "caption": {
+            "en": "Primary colours",
+            "de": "Primärfarben"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-08.webp",
+          "caption": {
+            "en": "Secondary colours",
+            "de": "Sekundärfarben"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-09.webp",
+          "caption": {
+            "en": "Primary typeface",
+            "de": "Primärschrift"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-10.webp",
+          "caption": {
+            "en": "Secondary typeface",
+            "de": "Sekundärschrift"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-11.webp",
+          "caption": {
+            "en": "Type hierarchy",
+            "de": "Typografische Hierarchie"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-12.webp",
+          "caption": {
+            "en": "A show of hands: the illustrations",
+            "de": "Die Illustrationen: eine Familie von Händen"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-13.webp",
           "caption": {
             "en": "Enamel pins",
             "de": "Emaille-Pins"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/randevue-business-cards.webp",
+          "image": "/images/uploads/randevue-cs-14.webp",
+          "caption": {
+            "en": "Interface icons (selected set)",
+            "de": "Interface-Icons (ausgewähltes Set)"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-15.webp",
+          "caption": {
+            "en": "App icon and profile images",
+            "de": "App-Icon und Profilbilder"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-16.webp",
+          "caption": {
+            "en": "Email signature",
+            "de": "E-Mail-Signatur"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-17.webp",
           "caption": {
             "en": "Business cards",
             "de": "Visitenkarten"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/randevue-envelope-letterhead.webp",
+          "image": "/images/uploads/randevue-cs-18.webp",
           "caption": {
-            "en": "Envelope and letterhead",
-            "de": "Umschlag und Briefpapier"
+            "en": "Letterhead and envelope",
+            "de": "Briefpapier und Umschlag"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/randevue-notebook.webp",
+          "image": "/images/uploads/randevue-cs-19.webp",
           "caption": {
-            "en": "Notebook",
-            "de": "Notizbuch"
+            "en": "Envelope",
+            "de": "Umschlag"
           },
-          "wide": false
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-20.webp",
+          "caption": {
+            "en": "Notebook and tote",
+            "de": "Notizbuch und Tragetasche"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-21.webp",
+          "caption": {
+            "en": "Notebook and tote in use",
+            "de": "Notizbuch und Tragetasche im Einsatz"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-22.webp",
+          "caption": {
+            "en": "Stickers and keychains",
+            "de": "Sticker und Schlüsselanhänger"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-23.webp",
+          "caption": {
+            "en": "Photography",
+            "de": "Fotografie"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-24.webp",
+          "caption": {
+            "en": "Campaign posters",
+            "de": "Kampagnenplakate"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-25.webp",
+          "caption": {
+            "en": "Billboard",
+            "de": "Plakatwand"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-26.webp",
+          "caption": {
+            "en": "Bus-stop poster",
+            "de": "Plakat an der Haltestelle"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/randevue-cs-27.webp",
+          "caption": {
+            "en": "From a phone to a billboard",
+            "de": "Vom Smartphone bis zur Plakatwand"
+          },
+          "wide": true
         }
       ]
     },
