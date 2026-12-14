@@ -343,7 +343,7 @@
       "client": "Payriff & MPAY",
       "category": "social",
       "status": "published",
-      "featured": true,
+      "featured": false,
       "year": "2025–2026",
       "cover_image": "/images/uploads/p3d-cover.webp",
       "cover_style": "3d",
