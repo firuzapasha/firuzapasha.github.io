@@ -1768,22 +1768,22 @@
     },
     {
       "title": {
-        "en": "Oneoffice Logo Design",
-        "de": "Oneoffice Logodesign"
+        "en": "Social Media Posters — Motion",
+        "de": "Social-Media-Poster — Motion"
       },
-      "client": "Oneoffice",
-      "category": "brand",
+      "client": "Motion",
+      "category": "motion",
       "status": "published",
       "featured": false,
       "year": "",
       "cover_image": "",
-      "cover_style": "logo",
-      "cover_color": "sand",
-      "cover_letter": "O",
-      "behance": "https://www.behance.net/gallery/129636841/Oneoffice-logo-design",
+      "cover_style": "motion",
+      "cover_color": "ink",
+      "cover_letter": "M",
+      "behance": "https://www.behance.net/gallery/175061329/Social-Media-Posters-Motion",
       "summary": {
-        "en": "Logo design for Oneoffice.",
-        "de": "Logodesign für Oneoffice."
+        "en": "Animated social media posters.",
+        "de": "Animierte Social-Media-Poster."
       },
       "body": {
         "en": "",
