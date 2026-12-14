@@ -1051,8 +1051,8 @@
     },
     {
       "title": {
-        "en": "Cüzdan — Branding & Outdoor",
-        "de": "Cüzdan — Branding & Außenwerbung"
+        "en": "Cüzdan — Visual Identity & Brandbook",
+        "de": "Cüzdan — Visuelle Identität & Brandbook"
       },
       "client": "Cüzdan",
       "category": "brand",
@@ -1065,109 +1065,269 @@
       "cover_letter": "C",
       "behance": "",
       "summary": {
-        "en": "Cüzdan (\"wallet\" in Azerbaijani) is a payment app. I took its identity, built around a smiling \"ü\", from billboards to business cards, so the brand feels *friendly and recognisable* everywhere.",
-        "de": "Cüzdan (aserbaidschanisch für „Geldbörse“) ist eine Bezahl-App. Ich habe die Identität rund um ein lächelndes „ü“ von Plakatwänden bis zu Visitenkarten umgesetzt, damit die Marke überall *freundlich und wiedererkennbar* wirkt."
+        "en": "Cüzdan (\"wallet\" in Azerbaijani) is a mobile wallet. I built its visual identity around *the smiling Ü* in the logo, from the app icon to billboards, stationery and a 53-page brandbook.",
+        "de": "Cüzdan (aserbaidschanisch für „Geldbörse“) ist eine mobile Wallet. Ich habe die visuelle Identität rund um *das lächelnde Ü* im Logo aufgebaut, vom App-Icon über Plakatwände und Geschäftsausstattung bis zu einem 53-seitigen Brandbook."
       },
       "body": {
-        "en": "### What I did\n\n- **Outdoor:** a billboard, a city-light poster and roll-up banners with the line \"Ödənişlərində rahatlıq buradan başlayır!\" (\"Ease in your payments starts here!\").\n- **Stationery:** business cards, letterhead, folder, envelopes and an ID badge.\n- **Merchandise:** tumblers, pin badges, a tote bag and desk flags.\n- **System:** deep blue with a bright sky-blue accent, and a repeat pattern made from the \"ü\" symbol.\n\n**Tools:** Illustrator, Photoshop",
-        "de": "### Meine Arbeit\n\n- **Außenwerbung:** eine Plakatwand, ein City-Light-Plakat und Roll-up-Banner mit der Zeile „Ödənişlərində rahatlıq buradan başlayır!“ („Bequemes Bezahlen beginnt hier!“).\n- **Geschäftsausstattung:** Visitenkarten, Briefpapier, Mappe, Umschläge und ein Mitarbeiterausweis.\n- **Merchandise:** Thermobecher, Buttons, eine Tragetasche und Tischfahnen.\n- **System:** tiefes Blau mit einem hellen Himmelblau als Akzent und ein Muster aus dem „ü“-Symbol.\n\n**Tools:** Illustrator, Photoshop"
+        "en": "### The brief\n\nMake everyday payments feel friendly, while keeping the sense of trust people expect from a wallet.\n\n### The idea\n\nThe Ü in the existing logo already looks like a smile, so I made it the heart of the brand. It glows on a phone screen, repeats as a subtle pattern on stationery and fills the side of a billboard. In the pattern, one bright Ü marks a starting point, echoing the line \"Buradan başlayaq!\" (\"Let's start here!\").\n\n### What I designed\n\n- **Logo system:** proportions, clear space and versions of the wordmark for each background.\n- **Colour and type:** two blues lead the palette, with one typeface for print and one for digital.\n- **Brand elements:** the Ü symbol, the pattern, interface icons and 3D service icons.\n- **Digital:** the app icon, app screens, a social media template, website, slide deck and email signature.\n- **Stationery and merch:** business cards, letterhead, envelopes, folder, ID badges, desk flags, bags and tumblers.\n- **Outdoor:** a billboard, a city-light poster, roll-up banners and building signage.\n- **Brandbook:** a 53-page guide in Azerbaijani. Each section pairs a design decision with an example.\n\n**Role:** Visual identity, brand elements and brandbook\n**Tools:** Illustrator, Photoshop",
+        "de": "### Die Aufgabe\n\nAlltägliche Zahlungen sollten sich freundlich anfühlen und dabei das Vertrauen vermitteln, das man von einer Geldbörse erwartet.\n\n### Die Idee\n\nDas Ü im bestehenden Logo sieht schon wie ein Lächeln aus, also habe ich es zum Herzstück der Marke gemacht. Es leuchtet auf dem Handybildschirm, wiederholt sich als dezentes Muster auf der Geschäftsausstattung und füllt die Seite einer Plakatwand. Im Muster markiert ein helles Ü einen Startpunkt, passend zur Zeile „Buradan başlayaq!“ („Lass uns hier anfangen!“).\n\n### Meine Arbeit\n\n- **Logo-System:** Proportionen, Schutzraum und Versionen der Wortmarke für jeden Hintergrund.\n- **Farbe und Schrift:** Zwei Blautöne führen die Palette an, dazu eine Schrift für Print und eine für Digital.\n- **Markenelemente:** das Ü-Symbol, das Muster, Interface-Icons und 3D-Service-Icons.\n- **Digital:** das App-Icon, App-Screens, eine Social-Media-Vorlage, Website, Präsentation und E-Mail-Signatur.\n- **Geschäftsausstattung und Merchandise:** Visitenkarten, Briefpapier, Umschläge, Mappe, Ausweise, Tischfahnen, Taschen und Thermobecher.\n- **Außenwerbung:** eine Plakatwand, ein City-Light-Plakat, Roll-up-Banner und Gebäudebeschriftung.\n- **Brandbook:** ein 53-seitiger Leitfaden auf Aserbaidschanisch. Jeder Abschnitt verbindet eine Designentscheidung mit einem Beispiel.\n\n**Rolle:** Visuelle Identität, Markenelemente und Brandbook\n**Tools:** Illustrator, Photoshop"
       },
       "gallery": [
         {
-          "image": "/images/uploads/cuzdan-billboard.webp",
+          "image": "/images/uploads/cuzdan-cs-01.webp",
           "caption": {
-            "en": "Billboard",
-            "de": "Plakatwand"
+            "en": "Cüzdan: visual identity and brandbook",
+            "de": "Cüzdan: visuelle Identität und Brandbook"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/cuzdan-city-poster.webp",
+          "image": "/images/uploads/cuzdan-cs-02.webp",
           "caption": {
-            "en": "City-light poster",
-            "de": "City-Light-Plakat"
+            "en": "About the project",
+            "de": "Über das Projekt"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/cuzdan-roll-ups.webp",
+          "image": "/images/uploads/cuzdan-cs-03.webp",
           "caption": {
-            "en": "Roll-up banners",
-            "de": "Roll-up-Banner"
+            "en": "The smiling Ü in 3D",
+            "de": "Das lächelnde Ü in 3D"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/cuzdan-business-cards.webp",
+          "image": "/images/uploads/cuzdan-cs-04.webp",
+          "caption": {
+            "en": "Proportions and clear space",
+            "de": "Proportionen und Schutzraum"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-05.webp",
+          "caption": {
+            "en": "The wordmark on each background colour",
+            "de": "Die Wortmarke auf jeder Hintergrundfarbe"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-06.webp",
+          "caption": {
+            "en": "The Ü symbol in four colourways",
+            "de": "Das Ü-Symbol in vier Farbvarianten"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-07.webp",
+          "caption": {
+            "en": "Two blues lead the palette",
+            "de": "Zwei Blautöne führen die Palette an"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-08.webp",
+          "caption": {
+            "en": "Two typefaces: one for print, one for digital",
+            "de": "Zwei Schriften: eine für Print, eine für Digital"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-09.webp",
+          "caption": {
+            "en": "Brand pattern: the first smile and the center smile",
+            "de": "Markenmuster: das erste und das mittlere Lächeln"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-10.webp",
+          "caption": {
+            "en": "Notebook",
+            "de": "Notizbuch"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-11.webp",
           "caption": {
             "en": "Business cards",
             "de": "Visitenkarten"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/cuzdan-letterhead.webp",
+          "image": "/images/uploads/cuzdan-cs-12.webp",
           "caption": {
-            "en": "Letterhead",
-            "de": "Briefpapier"
+            "en": "A second card layout with print specifications",
+            "de": "Ein zweites Kartenlayout mit Druckvorgaben"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/cuzdan-folder.webp",
-          "caption": {
-            "en": "Presentation folder",
-            "de": "Präsentationsmappe"
-          },
-          "wide": false
-        },
-        {
-          "image": "/images/uploads/cuzdan-envelope.webp",
+          "image": "/images/uploads/cuzdan-cs-13.webp",
           "caption": {
             "en": "Envelopes",
             "de": "Umschläge"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/cuzdan-id-badge.webp",
+          "image": "/images/uploads/cuzdan-cs-14.webp",
           "caption": {
-            "en": "ID badge",
-            "de": "Mitarbeiterausweis"
+            "en": "Document envelope and folder",
+            "de": "Dokumentenumschlag und Mappe"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/cuzdan-desk-flags.webp",
+          "image": "/images/uploads/cuzdan-cs-15.webp",
+          "caption": {
+            "en": "Presentation folder with letter",
+            "de": "Präsentationsmappe mit Brief"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-16.webp",
+          "caption": {
+            "en": "Letterhead",
+            "de": "Briefpapier"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-17.webp",
+          "caption": {
+            "en": "ID badges and lanyards",
+            "de": "Ausweise und Schlüsselbänder"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-18.webp",
           "caption": {
             "en": "Desk flags",
             "de": "Tischfahnen"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/cuzdan-tumblers.webp",
+          "image": "/images/uploads/cuzdan-cs-19.webp",
+          "caption": {
+            "en": "Tote bag and backpack",
+            "de": "Tragetasche und Rucksack"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-20.webp",
           "caption": {
             "en": "Tumblers",
             "de": "Thermobecher"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/cuzdan-pins.webp",
+          "image": "/images/uploads/cuzdan-cs-21.webp",
           "caption": {
-            "en": "Pin badges",
-            "de": "Buttons"
+            "en": "The app icon",
+            "de": "Das App-Icon"
           },
-          "wide": false
+          "wide": true
         },
         {
-          "image": "/images/uploads/cuzdan-tote.webp",
+          "image": "/images/uploads/cuzdan-cs-22.webp",
           "caption": {
-            "en": "Tote bag",
-            "de": "Tragetasche"
+            "en": "App screens",
+            "de": "App-Screens"
           },
-          "wide": false
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-23.webp",
+          "caption": {
+            "en": "Interface icons",
+            "de": "Interface-Icons"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-24.webp",
+          "caption": {
+            "en": "3D service icons",
+            "de": "3D-Service-Icons"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-25.webp",
+          "caption": {
+            "en": "The app icon in glass and light",
+            "de": "Das App-Icon in Glas und Licht"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-26.webp",
+          "caption": {
+            "en": "A square social media post",
+            "de": "Ein quadratischer Social-Media-Post"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-27.webp",
+          "caption": {
+            "en": "Website, slide deck and email signature",
+            "de": "Website, Präsentation und E-Mail-Signatur"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-28.webp",
+          "caption": {
+            "en": "City-light poster and roll-up banners",
+            "de": "City-Light-Plakat und Roll-up-Banner"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-29.webp",
+          "caption": {
+            "en": "Billboard",
+            "de": "Plakatwand"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-30.webp",
+          "caption": {
+            "en": "Wall sign",
+            "de": "Wandschild"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-31.webp",
+          "caption": {
+            "en": "Facade signage",
+            "de": "Fassadenbeschriftung"
+          },
+          "wide": true
+        },
+        {
+          "image": "/images/uploads/cuzdan-cs-32.webp",
+          "caption": {
+            "en": "The 53-page brandbook",
+            "de": "Das 53-seitige Brandbook"
+          },
+          "wide": true
         }
       ]
     },
