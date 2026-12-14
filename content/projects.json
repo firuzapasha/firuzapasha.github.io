@@ -124,31 +124,6 @@
     },
     {
       "title": {
-        "en": "3D Social Media Posts",
-        "de": "3D-Social-Media-Posts"
-      },
-      "client": "Payriff",
-      "category": "motion",
-      "status": "archived",
-      "featured": false,
-      "year": "",
-      "cover_image": "",
-      "cover_style": "3d",
-      "cover_color": "sky",
-      "cover_letter": "P",
-      "behance": "https://www.behance.net/gallery/187335803/3D-Social-Media-Posts-Payriff",
-      "summary": {
-        "en": "3D social media posts for Payriff.",
-        "de": "3D-Social-Media-Posts für Payriff."
-      },
-      "body": {
-        "en": "",
-        "de": ""
-      },
-      "gallery": []
-    },
-    {
-      "title": {
         "en": "Social Media Campaigns",
         "de": "Social-Media-Kampagnen"
       },
