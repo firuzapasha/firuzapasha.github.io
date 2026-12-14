@@ -1587,31 +1587,6 @@
     },
     {
       "title": {
-        "en": "UBank Video Presentation",
-        "de": "UBank Videopräsentation"
-      },
-      "client": "Unibank",
-      "category": "motion",
-      "status": "published",
-      "featured": true,
-      "year": "",
-      "cover_image": "",
-      "cover_style": "motion",
-      "cover_color": "coral",
-      "cover_letter": "U",
-      "behance": "https://www.behance.net/gallery/153623465/Unibank-UBank-Video-Presentation",
-      "summary": {
-        "en": "A video presentation for Unibank’s UBank.",
-        "de": "Eine Videopräsentation für UBank von Unibank."
-      },
-      "body": {
-        "en": "",
-        "de": ""
-      },
-      "gallery": []
-    },
-    {
-      "title": {
         "en": "Print Design & Merch",
         "de": "Printdesign & Merch"
       },
