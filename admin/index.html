@@ -1083,10 +1083,11 @@ function viewExperience(){
     ]),
   ];
 }
-const UI_KEYS = [["work", "Menu: Work"], ["about", "Menu: About"], ["xp", "Menu: Experience"], ["process", "Menu: Process"], ["contact", "Menu: Contact"], ["viewWork", "Top of the page: first button"], ["getInTouch", "Top of the page: second button"], ["allProjects", "Button under Selected work"], ["cv", "CV button"], ["emailMe", "Email button"], ["copy", "Copy-email button"], ["copied", "Shown after copying the email"], ["education", "Heading above education"], ["localTime", "Footer: local time"], ["backTop", "Footer: back to top"], ["view", "Round label when the mouse is on a project"], ["backHome", "All work page: back button"], ["all", "All work page: “All” filter"], ["grid", "All work page: Grid"], ["list", "All work page: List"], ["openBehance", "All work page: Behance button"], ["allWork", "Project page: back button"], ["client", "Project page: Client"], ["category", "Project page: Category"], ["year", "Project page: Year"], ["viewBehance", "Project page: Behance button"], ["nextProject", "Project page: Next project"], ["thanks", "Project page: closing words (e.g. Thanks for watching.)"], ["thanksSub", "Project page: line under the closing words"]];
+const UI_KEYS = [["work", "Menu: Work"], ["about", "Menu: About"], ["xp", "Menu: Experience"], ["process", "Menu: Process"], ["contact", "Menu: Contact"], ["viewWork", "Top of the page: first button"], ["getInTouch", "Top of the page: second button"], ["allProjects", "Button under Selected work"], ["cv", "CV button"], ["emailMe", "Email button"], ["copy", "Copy-email button"], ["copied", "Shown after copying the email"], ["education", "Heading above education"], ["localTime", "Footer: local time"], ["backTop", "Footer: back to top"], ["view", "Round label when the mouse is on a project"], ["backHome", "All work page: back button"], ["all", "All work page: “All” filter"], ["grid", "All work page: Grid"], ["list", "All work page: List"], ["openBehance", "All work page: Behance button"], ["allWork", "Project page: back button"], ["client", "Project page: Client"], ["category", "Project page: Category"], ["year", "Project page: Year"], ["viewBehance", "Project page: Behance button"], ["nextProject", "Project page: Next project"], ["impressum", "Footer: Impressum link and page title"], ["privacy", "Footer: privacy link and page title"], ["thanks", "Project page: closing words (e.g. Thanks for watching.)"], ["thanksSub", "Project page: line under the closing words"]];
 function viewProfile(){
   const G = DATA.general;
   if (!G.ui || typeof G.ui!=='object') G.ui = {};
+  if (!G.legal || typeof G.legal!=='object') G.legal = {name:'',street:'',city:'',country:'Deutschland',phone:'',vat:'',updated:'',impressum:{en:'',de:''},privacy:{en:'',de:''}};
   return [
     h('p',{class:'intro'}, 'Your name, photo, contact details and links.'),
     panel('You', null, [
@@ -1109,6 +1110,16 @@ function viewProfile(){
       F(bi('header_status','Text in the top bar (computer screens)'), G),
       F(bi('mobile_badge','Extra badge on phones',{hint:'E.g. the work permit note. Leave empty to hide.'}), G),
     ]),
+    panel('Impressum & privacy policy', 'Required by German law. Shown on firuzapasha.com/#impressum and /#datenschutz, linked in the footer of every page.', [
+      h('p',{class:'hint', style:{margin:'0 0 14px'}}, 'Your real postal address must be shown (no P.O. box). Use your name exactly as in your passport or residence permit.'),
+      F({key:'name', label:'Full legal name', ph:'e.g. Firuza Pashazade'}, G.legal),
+      h('div',{class:'row2'}, F({key:'street', label:'Street and house number', ph:'e.g. Musterstraße 1'}, G.legal), F({key:'city', label:'Postcode and city', ph:'e.g. 77933 Lahr/Schwarzwald'}, G.legal)),
+      h('div',{class:'row2'}, F({key:'country', label:'Country', ph:'Deutschland'}, G.legal), F({key:'phone', label:'Phone (recommended)', ph:'+49 …'}, G.legal)),
+      h('div',{class:'row2'}, F({key:'vat', label:'VAT ID / USt-IdNr. (only if you have one)', ph:'DE…'}, G.legal), F({key:'updated', label:'Privacy policy date', ph:'Dezember 2026'}, G.legal)),
+      h('p',{class:'hint'}, 'In the texts below, {{name}}, {{address}}, {{email}}, {{phone_line}}, {{vat_line}} and {{date}} are filled in automatically from the boxes above — keep them.'),
+      F({key:'impressum', label:'Impressum text', type:'markdown'}, G.legal),
+      F({key:'privacy', label:'Privacy policy text (Datenschutzerklärung)', type:'markdown'}, G.legal),
+    ], false),
     panel('Buttons & small words', 'Menu items, button texts and other small labels', [ h('p',{class:'hint'}, 'Leave a box empty to use the standard text.'), ...UI_KEYS.map(([k,l])=>F(bi(k,l), G.ui)) ], false),
     panel('Google & browser tab', null, [ F(bi('page_title','Browser tab title'), G), F(bi('page_description','Description for Google',{type:'textarea', rows:2}), G) ], false),
   ];

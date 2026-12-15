@@ -18,11 +18,16 @@
 <meta name="twitter:image" content="https://firuzapasha.com/images/og.jpg">
 <meta name="theme-color" content="#F3EFE8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%23141414%22/%3E%3Ctext x=%2214%22 y=%2243%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2228%22 fill=%22%23F3EFE8%22%3EFP%3C/text%3E%3Ccircle cx=%2253%22 cy=%2240%22 r=%224%22 fill=%22%23FF4D2E%22/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/marked@15/marked.min.js" defer></script>
+<link rel="preload" href="assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script src="assets/js/marked.min.js" defer></script>
 <style>
+/* fonts are served from this site (no Google Fonts requests) */
+@font-face{font-family:"Geist";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/geist-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Geist";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/geist-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/instrument-serif-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/instrument-serif-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/instrument-serif-latin-400-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/instrument-serif-latin-ext-400-italic.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root{
   --paper:#F3EFE8;--paper-2:#E9E3D8;--card:#FBF9F5;--ink:#141414;--ink-2:#2E2C29;--muted:#6C675F;
   --line:rgba(20,20,20,.09);--line-2:rgba(20,20,20,.17);--accent:#FF4D2E;--accent-soft:#FFE0D6;--green:#2FA35A;
@@ -492,8 +497,9 @@ body.cursor-hide .cursor{opacity:0}
 @media (max-width:760px){.foot{grid-template-columns:1fr;text-align:center}.foot>:last-child{justify-self:center}}
 
 /* ---------- all work ---------- */
-#view-work,#view-project{display:none;padding-top:clamp(110px,12vw,150px);padding-bottom:clamp(80px,10vw,140px);min-height:100vh}
-body.r-work #view-home,body.r-project #view-home{display:none}
+#view-work,#view-project,#view-legal{display:none;padding-top:clamp(110px,12vw,150px);padding-bottom:clamp(80px,10vw,140px);min-height:100vh}
+body.r-work #view-home,body.r-project #view-home,body.r-legal #view-home{display:none}
+body.r-legal #view-legal{display:block}
 body.r-work #view-work,body.r-project #view-project{display:block}
 .back{display:inline-flex;align-items:center;gap:10px;height:42px;padding:0 18px 0 14px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line-2);font-size:14.5px;font-weight:500;transition:background .3s,color .3s}
 .back:hover{background:var(--ink);color:var(--paper)}
@@ -533,6 +539,18 @@ body.r-work #view-work,body.r-project #view-project{display:block}
 @media (max-width:1000px){.all{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.all{grid-template-columns:1fr}}
 
+/* ---------- legal pages ---------- */
+.legal-h{font-size:clamp(48px,8vw,120px);font-weight:500;letter-spacing:-.055em;line-height:.95;margin-top:30px}
+.legal-body{max-width:72ch;margin-top:clamp(36px,5vw,64px);font-size:17px;line-height:1.7;color:var(--ink-2)}
+.legal-body>*+*{margin-top:.9em}
+.legal-body h2{font-size:clamp(21px,1.8vw,26px);font-weight:500;letter-spacing:-.025em;line-height:1.2;color:var(--ink);margin-top:2em}
+.legal-body h2:first-child{margin-top:0}
+.legal-body a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;word-break:break-word}
+.legal-body strong{color:var(--ink);font-weight:600}
+.legal-body em{font-family:var(--sans);font-style:italic;color:var(--muted)}
+.legal-body .miss{display:inline-block;background:var(--accent-soft);color:#B3261E;border-radius:6px;padding:0 6px;font-weight:500}
+.foot a{color:inherit;border-bottom:1px solid rgba(255,255,255,.22);transition:color .3s,border-color .3s}
+.foot a:hover{color:var(--paper);border-color:var(--accent)}
 /* ---------- project page ---------- */
 .pj-top{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}
 .pj-title{font-size:clamp(46px,8.4vw,140px);font-weight:500;letter-spacing:-.055em;line-height:.94;max-width:15ch;margin-top:22px}
@@ -947,6 +965,15 @@ body.r-work #view-work,body.r-project #view-project{display:block}
   </div>
 </main>
 
+<!-- ================= LEGAL ================= -->
+<main id="view-legal">
+  <div class="wrap">
+    <a href="#" class="back" data-home><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span data-ui="backHome"></span></a>
+    <h1 class="legal-h" id="legalTitle"></h1>
+    <div class="legal-body" id="legalBody"></div>
+  </div>
+</main>
+
 <footer class="contact" id="contact">
   <div class="c-glow" id="cglow" aria-hidden="true"></div>
   <div class="wrap">
@@ -961,22 +988,22 @@ body.r-work #view-work,body.r-project #view-project{display:block}
     <div class="c-phone rv d2" id="phoneLine"></div>
     <div class="c-soc rv d3" id="socials"></div>
     <div class="foot">
-      <span>© <span id="year"></span> <b><span data-first>Firuza</span> <span data-name></span></b> · <span id="cLoc"></span></span>
-      <span><span data-ui="localTime"></span> <b id="clock2">--:--</b></span>
+      <span>© <span id="year"></span> <b><span data-first>Firuza</span> <span data-name></span></b> · <a href="#impressum" data-ui="impressum"></a> · <a href="#datenschutz" data-ui="privacy"></a></span>
+      <span><span id="cLoc"></span> · <span data-ui="localTime"></span> <b id="clock2">--:--</b></span>
       <button id="toTop"><span class="roll"><span data-ui="backTop"></span><span data-ui="backTop" aria-hidden="true"></span></span> ↑</button>
     </div>
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/lenis.min.js"></script>
 <script>
 (() => {
 const BASE = document.documentElement.dataset.base || '';
 /* Fixed interface words. Everything else comes from the /content files, edited in /admin. */
 const UI = {
- en:{work:'Work',about:'About',xp:'Experience',process:'Process',contact:'Contact',allProjects:'All projects',viewWork:'View work',getInTouch:'Get in touch',backHome:'Back home',allWork:'All work',grid:'Grid',list:'List',all:'All',openBehance:'Open Behance',viewBehance:'View on Behance',nextProject:'Next project',thanks:'Thanks for watching.',thanksSub:'Like what you see? Let’s work together.',copy:'Copy',copied:'Copied ✓',emailMe:'Email me',localTime:'Local time',view:'View',cv:'Download CV',client:'Client',category:'Category',year:'Year',education:'Education',backTop:'Back to top',cWork:'Work',cHome:'Home',cLang:'English',
+ en:{work:'Work',about:'About',xp:'Experience',process:'Process',contact:'Contact',allProjects:'All projects',viewWork:'View work',getInTouch:'Get in touch',backHome:'Back home',allWork:'All work',grid:'Grid',list:'List',all:'All',openBehance:'Open Behance',viewBehance:'View on Behance',nextProject:'Next project',impressum:'Impressum',privacy:'Privacy policy',thanks:'Thanks for watching.',thanksSub:'Like what you see? Let’s work together.',copy:'Copy',copied:'Copied ✓',emailMe:'Email me',localTime:'Local time',view:'View',cv:'Download CV',client:'Client',category:'Category',year:'Year',education:'Education',backTop:'Back to top',cWork:'Work',cHome:'Home',cLang:'English',
    cats:{social:'Social Media',motion:'3D & Motion',brand:'Branding',print:'Print',web:'Web & UI',other:'Other'}},
- de:{work:'Arbeiten',about:'Über mich',xp:'Erfahrung',process:'Prozess',contact:'Kontakt',allProjects:'Alle Projekte',viewWork:'Arbeiten ansehen',getInTouch:'Kontakt aufnehmen',backHome:'Zurück',allWork:'Alle Arbeiten',grid:'Raster',list:'Liste',all:'Alle',openBehance:'Behance öffnen',viewBehance:'Auf Behance ansehen',nextProject:'Nächstes Projekt',thanks:'Danke fürs Anschauen.',thanksSub:'Gefällt dir meine Arbeit? Lass uns zusammenarbeiten.',copy:'Kopieren',copied:'Kopiert ✓',emailMe:'E-Mail schreiben',localTime:'Ortszeit',view:'Ansehen',cv:'Lebenslauf',client:'Kunde',category:'Kategorie',year:'Jahr',education:'Ausbildung',backTop:'Nach oben',cWork:'Arbeiten',cHome:'Start',cLang:'Deutsch',
+ de:{work:'Arbeiten',about:'Über mich',xp:'Erfahrung',process:'Prozess',contact:'Kontakt',allProjects:'Alle Projekte',viewWork:'Arbeiten ansehen',getInTouch:'Kontakt aufnehmen',backHome:'Zurück',allWork:'Alle Arbeiten',grid:'Raster',list:'Liste',all:'Alle',openBehance:'Behance öffnen',viewBehance:'Auf Behance ansehen',nextProject:'Nächstes Projekt',impressum:'Impressum',privacy:'Datenschutz',thanks:'Danke fürs Anschauen.',thanksSub:'Gefällt dir meine Arbeit? Lass uns zusammenarbeiten.',copy:'Kopieren',copied:'Kopiert ✓',emailMe:'E-Mail schreiben',localTime:'Ortszeit',view:'Ansehen',cv:'Lebenslauf',client:'Kunde',category:'Kategorie',year:'Jahr',education:'Ausbildung',backTop:'Nach oben',cWork:'Arbeiten',cHome:'Start',cLang:'Deutsch',
    cats:{social:'Social Media',motion:'3D & Motion',brand:'Branding',print:'Print',web:'Web & UI',other:'Sonstiges'}}
 };
 /* Used only when a field has never been saved in the admin yet. */
@@ -1226,6 +1253,7 @@ function renderLang(){
   $('langSw').classList.toggle('de', L==='de');
   $('langSw').querySelectorAll('button').forEach(b=>b.classList.toggle('on', b.dataset.lang===L));
   if(currentProject) renderProject(currentProject);
+  if(currentLegal) renderLegal(currentLegal);
 }
 
 /* ================= HERO CARDS ================= */
@@ -1283,6 +1311,31 @@ function setStep(i, force){
   vis.dataset.s = i % 4;
   const s = STEPS[i]; $('visChip').textContent = s ? (String(i+1).padStart(2,'0')+' · '+s.querySelector('h3').textContent) : '';
   const vf = $('visFile'), fn = s ? (s.dataset.file || VIS_FILES[i%4]) : ''; if(vf.textContent!==fn){ vf.style.opacity=0; setTimeout(()=>{ vf.textContent=fn; vf.style.opacity=1 },200) }
+}
+
+/* ================= LEGAL PAGES (Impressum / Datenschutz) ================= */
+let currentLegal = null;
+function renderLegal(k){
+  currentLegal = k;
+  const G = C.general, Lg = G.legal || {};
+  const missing = t => `<span class="miss">${esc(t)}</span>`;
+  const name = (Lg.name||'').trim() || ((G.first_name||'')+' '+tr(G.last_name)).trim();
+  const addr = [Lg.street, Lg.city, Lg.country].map(x=>(x||'').trim()).filter(Boolean);
+  const fill = {
+    name: esc(name),
+    address: addr.length>=2 ? addr.map(esc).join('  \n') : missing(L==='de'?'Anschrift fehlt – bitte im Admin eintragen':'Address missing – please add it in the admin'),
+    email: G.email ? `[${esc(G.email)}](mailto:${esc(G.email)})` : '',
+    phone_line: (Lg.phone||'').trim() ? (L==='de'?'Telefon: ':'Phone: ')+esc(Lg.phone.trim()) : '',
+    vat_line: (Lg.vat||'').trim() ? (L==='de'?'Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: ':'VAT ID according to § 27a UStG: ')+esc(Lg.vat.trim()) : '',
+    date: esc((Lg.updated||'').trim() || (L==='de'?'Dezember 2026':'December 2026'))
+  };
+  let txt = tr(k==='impressum' ? Lg.impressum : Lg.privacy) || '';
+  txt = txt.replace(/\{\{(\w+)\}\}/g, (m,t)=> t in fill ? fill[t] : m);
+  split($('legalTitle'), ui(k)); $('legalTitle').classList.add('in');
+  if(!window.marked) setTimeout(()=>{ if(currentLegal===k && window.marked) renderLegal(k) }, 400);
+  const out = window.marked ? window.marked.parse(txt) : txt.split(/\n{2,}/).map(p=>`<p>${p.replace(/  \n/g,'<br>')}</p>`).join('');
+  $('legalBody').innerHTML = out;
+  $('legalBody').querySelectorAll('a[href^="http"]').forEach(a=>{ a.target='_blank'; a.rel='noopener' });
 }
 
 /* ================= PROJECT PAGE ================= */
@@ -1449,16 +1502,19 @@ function wipe(label, mid){
 function parseRoute(){
   const h = location.hash.slice(1);
   if(h==='work') return {view:'work'};
+  if(h==='impressum') return {view:'legal', k:'impressum'};
+  if(h==='datenschutz'||h==='privacy') return {view:'legal', k:'privacy'};
   if(h.startsWith('p-')){ const p = PROJECTS.find(x=>x._slug===h.slice(2)); if(p) return {view:'project',p}; return {view:'work'} }
   return {view:'home'};
 }
 function render(r, keepScroll=false){
   const b = document.body; view = r.view;
-  b.classList.toggle('r-work', r.view==='work'); b.classList.toggle('r-project', r.view==='project');
+  b.classList.toggle('r-work', r.view==='work'); b.classList.toggle('r-project', r.view==='project'); b.classList.toggle('r-legal', r.view==='legal');
+  if(r.view==='legal') renderLegal(r.k); else currentLegal = null;
   if(r.view!=='project') currentProject = null;
   if(r.view==='project') renderProject(r.p);
   if(!keepScroll) scrollToY(0, true);
-  const v = $(r.view==='work'?'view-work':r.view==='project'?'view-project':'view-home');
+  const v = $(r.view==='work'?'view-work':r.view==='project'?'view-project':r.view==='legal'?'view-legal':'view-home');
   if(!keepScroll) v.querySelectorAll('.in').forEach(el=>{ if(!el.closest('.hero') && el.id!=='pjTitle') el.classList.remove('in') });
   observe(v); observe($('contact'));
   if(r.view==='work'){ if(!keepScroll) applyFilter('all') }
@@ -1471,7 +1527,7 @@ let firstRoute=true;
 function route(){
   const r = parseRoute();
   if(firstRoute){ firstRoute=false; render(r); return }
-  wipe(r.view==='home'?ui('cHome'):r.view==='work'?ui('cWork'):plain(tr(r.p.title)), ()=>render(r));
+  wipe(r.view==='home'?ui('cHome'):r.view==='work'?ui('cWork'):r.view==='legal'?ui(r.k):plain(tr(r.p.title)), ()=>render(r));
 }
 addEventListener('hashchange',route);
 addEventListener('popstate',()=>{ if(!location.hash) route() });
