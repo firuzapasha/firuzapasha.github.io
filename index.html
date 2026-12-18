@@ -539,6 +539,9 @@ body.r-work #view-work,body.r-project #view-project{display:block}
 @media (max-width:1000px){.all{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.all{grid-template-columns:1fr}}
 
+/* ---------- small notice ---------- */
+.toast{position:fixed;left:50%;bottom:28px;z-index:120;translate:-50% 20px;opacity:0;background:var(--ink);color:var(--paper);padding:13px 20px;border-radius:99px;font-size:14.5px;font-weight:500;box-shadow:0 20px 40px -16px rgba(0,0,0,.4);transition:opacity .4s,translate .6s var(--ease);max-width:calc(100vw - 32px);text-align:center}
+.toast.on{opacity:1;translate:-50% 0}
 /* ---------- legal pages ---------- */
 .legal-h{font-size:clamp(48px,8vw,120px);font-weight:500;letter-spacing:-.055em;line-height:.95;margin-top:30px}
 .legal-body{max-width:72ch;margin-top:clamp(36px,5vw,64px);font-size:17px;line-height:1.7;color:var(--ink-2)}
@@ -1313,6 +1316,29 @@ function setStep(i, force){
   const vf = $('visFile'), fn = s ? (s.dataset.file || VIS_FILES[i%4]) : ''; if(vf.textContent!==fn){ vf.style.opacity=0; setTimeout(()=>{ vf.textContent=fn; vf.style.opacity=1 },200) }
 }
 
+/* ================= VISITOR STATISTICS (GoatCounter, no cookies) =================
+   Only on the real domain. Devices where the admin was opened (or firuzapasha.com/#no-stats) are never counted. */
+let statsOff = false; try { statsOff = localStorage.getItem('fp-no-stats')==='1' || localStorage.getItem('skipgc')==='t'; } catch(e){}
+let refSent = false;
+function gc(path, title, isEvent){
+  const code = C && C.general && C.general.stats && String(C.general.stats.code||'').trim().toLowerCase();
+  if(!code || !/^[a-z0-9-]+$/.test(code) || statsOff || navigator.webdriver) return;
+  if(!/(^|\.)firuzapasha\.com$/.test(location.hostname)) return;
+  const q = new URLSearchParams({p:path, t:title||'', s:String(screen.width||0), b:'0', rnd:Math.random().toString(36).slice(2)});
+  if(isEvent) q.set('e','true'); else if(!refSent){ refSent = true; if(document.referrer && !document.referrer.includes(location.hostname)) q.set('r', document.referrer); }
+  try { const img = new Image(); img.referrerPolicy = 'no-referrer-when-downgrade'; img.src = `https://${code}.goatcounter.com/count?${q}`; } catch(e){}
+}
+document.addEventListener('click', e=>{
+  const a = e.target.closest('a[href]'); if(!a) return;
+  const href = a.getAttribute('href')||'';
+  if(href.startsWith('mailto:')) gc('email-click','Email click',true);
+  else if(a.id && /^cv/.test(a.id)) gc('cv-download','CV download',true);
+  else if(/behance\.net/.test(href)) gc('link-behance','Behance',true);
+  else if(/linkedin\.com/.test(href)) gc('link-linkedin','LinkedIn',true);
+  else if(/dribbble\.com/.test(href)) gc('link-dribbble','Dribbble',true);
+  else if(/^https?:/.test(href) && !href.includes(location.hostname)) gc('link-other','Other link',true);
+}, true);
+
 /* ================= LEGAL PAGES (Impressum / Datenschutz) ================= */
 let currentLegal = null;
 function renderLegal(k){
@@ -1501,6 +1527,13 @@ function wipe(label, mid){
 }
 function parseRoute(){
   const h = location.hash.slice(1);
+  if(h==='no-stats' || h==='count-me'){
+    try{ if(h==='no-stats'){ localStorage.setItem('fp-no-stats','1'); localStorage.setItem('skipgc','t'); statsOff = true; } else { localStorage.setItem('fp-no-stats','0'); localStorage.removeItem('skipgc'); statsOff = false; } }catch(e){}
+    history.replaceState('', '', location.pathname+location.search);
+    const t = document.createElement('div'); t.className = 'toast'; t.textContent = h==='no-stats' ? 'This device is no longer counted in your statistics ✓' : 'This device is counted again';
+    document.body.appendChild(t); setTimeout(()=>t.classList.add('on'),30); setTimeout(()=>{ t.classList.remove('on'); setTimeout(()=>t.remove(),600) },3800);
+    return {view:'home'};
+  }
   if(h==='work') return {view:'work'};
   if(h==='impressum') return {view:'legal', k:'impressum'};
   if(h==='datenschutz'||h==='privacy') return {view:'legal', k:'privacy'};
@@ -1522,6 +1555,7 @@ function render(r, keepScroll=false){
   $('tml').style.setProperty('--tw', ($('tml').clientWidth-14-58-8-16)+'px');
   if(pendingSection){ const id=pendingSection; pendingSection=null; setTimeout(()=>goSection(id),450) }
   curK=''; onScroll();
+  if(!keepScroll) gc(r.view==='home'?'/':r.view==='work'?'/work':r.view==='legal'?(r.k==='impressum'?'/impressum':'/datenschutz'):'/p/'+r.p._slug, r.view==='project'?tr(r.p.title):document.title);
 }
 let firstRoute=true;
 function route(){

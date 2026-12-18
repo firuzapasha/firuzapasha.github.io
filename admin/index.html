@@ -93,7 +93,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400}
   .mob-brand{display:flex}
   .top{padding:12px 0 10px;flex-wrap:wrap}
   .top h2{order:3;width:100%;font-size:28px;margin-top:4px}
-  .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(251,249,245,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 6px calc(6px + var(--safe-b))}
+  .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(251,249,245,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 6px calc(6px + var(--safe-b))}
   .tabbar a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:500;color:var(--muted);text-decoration:none;padding:6px 0;border-radius:10px}
   .tabbar a svg{width:22px;height:22px}
   .tabbar a.on{color:var(--ink)}
@@ -416,6 +416,40 @@ textarea.inp.mdta{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-s
 .cv .swatches i{width:3.5cqw}
 
 .cv img,.cv video{object-position:var(--op,center)}
+
+/* statistics */
+.st-dev{display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:12px;background:var(--ok-soft);color:#14603C;font-weight:500;font-size:14px;margin-bottom:10px;flex-wrap:wrap}
+.st-dev i{width:8px;height:8px;border-radius:50%;background:var(--ok)}
+.st-dev.warn{background:var(--warn-soft);color:#7A4E0E}.st-dev.warn i{background:var(--warn)}
+.st-dev .sp{flex:1}
+.st-range{margin-bottom:16px}
+.st-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.st-kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
+.st-kpi b{display:block;font-size:34px;font-weight:600;letter-spacing:-.04em;line-height:1}
+.st-kpi span{display:block;font-size:13.5px;color:var(--muted);margin-top:8px}
+.st-card{padding:18px 22px 20px}
+.st-h{display:flex;align-items:center;margin-bottom:14px}.st-h h3{font-size:16px;font-weight:600;letter-spacing:-.02em}
+.st-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.st-max{font-size:12px;color:var(--muted);margin-bottom:6px}
+.st-chart{display:flex;align-items:flex-end;gap:3px;height:150px;border-bottom:1px solid var(--line-2)}
+.st-col{flex:1;height:100%;display:flex;align-items:flex-end;cursor:default}
+.st-col i{display:block;width:100%;background:var(--accent);border-radius:4px 4px 1px 1px;opacity:.85;transition:opacity .2s}
+.st-col:hover i{opacity:1;background:var(--ink)}
+.st-axis{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:6px}
+.st-list{display:flex;flex-direction:column;gap:6px}
+.st-row{position:relative;display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:8px;font-size:14px;overflow:hidden}
+.st-bar{position:absolute;left:0;top:0;bottom:0;background:var(--paper-2);border-radius:8px;z-index:0}
+.st-row>*:not(.st-bar){position:relative;z-index:1}
+.st-name{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.st-row b{font-weight:600;font-variant-numeric:tabular-nums}
+.st-row small{width:38px;text-align:right;color:var(--muted);font-size:12px}
+.st-empty{color:var(--muted);font-size:14px}
+.st-loading{padding:30px 0;color:var(--muted);display:flex;gap:10px;align-items:center}
+.st-err{background:var(--warn-soft);border-radius:12px;padding:16px 18px;margin-bottom:16px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;font-size:14.5px}
+.st-foot{font-size:13px;color:var(--muted);margin:4px 0 26px}.st-foot a{color:var(--ink);text-decoration:underline}
+.st-steps{margin:0 0 18px 18px;display:flex;flex-direction:column;gap:8px;font-size:14.5px}.st-steps a{color:var(--accent);text-decoration:underline}
+.st-keyrow{display:flex;gap:8px;align-items:center}.st-keyrow .inp{flex:1}
+@media (max-width:760px){.st-kpis{grid-template-columns:1fr 1fr}.st-grid{grid-template-columns:1fr}.st-kpi b{font-size:28px}}
 </style>
 </head>
 <body>
@@ -457,6 +491,7 @@ function h(tag, attrs, ...kids){
 }
 const esc = s => String(s??'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const I = {
+  chart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
   grid:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg>',
   home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h10M4 17h13"/></svg>',
   case:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7"/></svg>',
@@ -1130,7 +1165,125 @@ const _F = F;
 F = function(def, obj){ if (def && def.row2) return h('div',{class:'row2'}, def.row2.map(d=>_F(d,obj))); if (def instanceof Node) return def; return _F(def, obj); };
 
 /* ================== SHELL & ROUTER ================== */
-const NAV = [['projects','Projects','grid'],['home','Home page','home'],['experience','Experience','case'],['profile','Profile & contact','user']];
+/* ================== STATISTICS (GoatCounter, cookieless) ================== */
+const STATS_KEY = 'fp-stats-key', NOSTATS = 'fp-no-stats';
+let statsRange = 30;
+// Opening the admin on a device means it is yours: stop counting it (unless you switched counting back on).
+try { if (localStorage.getItem(NOSTATS) !== '0') localStorage.setItem(NOSTATS, '1'); localStorage.setItem('skipgc','t'); } catch(e){}
+function pathLabels(){
+  const map = {'/':'Home page', '/work':'All work page', '/impressum':'Impressum', '/datenschutz':'Privacy policy'};
+  (DATA.projects.items||[]).filter(p=>p.status!=='archived').forEach(p=>{ map['/p/'+siteSlug(p)] = tr(p.title); });
+  return map;
+}
+const EVENT_NAMES = {'email-click':'Email clicks','cv-download':'CV downloads','link-behance':'Behance clicks','link-linkedin':'LinkedIn clicks','link-dribbble':'Dribbble clicks','link-other':'Other link clicks'};
+const fmtN = n => (+n||0).toLocaleString('en-US');
+async function gcGet(code, key, path, params={}){
+  const u = new URL(`https://${code}.goatcounter.com/api/v0/${path}`);
+  Object.entries(params).forEach(([k,v])=>u.searchParams.set(k,v));
+  const r = await fetch(u, {headers:{Authorization:'Bearer '+key}});
+  if (!r.ok){ const e = new Error('HTTP '+r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+function barList(rows, total, empty){
+  if (!rows.length) return h('p',{class:'st-empty'}, empty);
+  const max = Math.max(1, ...rows.map(r=>r.n));
+  return h('div',{class:'st-list'}, rows.map(r=>h('div',{class:'st-row'},
+    h('div',{class:'st-bar', style:{width:(r.n/max*100).toFixed(1)+'%'}}),
+    h('span',{class:'st-name', title:r.title||r.name}, r.name),
+    h('b',{}, fmtN(r.n)),
+    total ? h('small',{}, Math.round(r.n/total*100)+'%') : null)));
+}
+function dayChart(stats){
+  const days = (stats||[]).map(s=>({d:s.day, n:s.daily||0}));
+  if (!days.length) return h('p',{class:'st-empty'}, 'No visits yet.');
+  const max = Math.max(1, ...days.map(d=>d.n));
+  const wrap = h('div',{class:'st-chart'});
+  days.forEach(d=>{ const dt = new Date(d.d+'T12:00:00'); wrap.append(h('div',{class:'st-col', title:`${dt.toLocaleDateString('en-GB',{weekday:'short', day:'numeric', month:'short'})}: ${fmtN(d.n)} visitor${d.n===1?'':'s'}`},
+    h('i',{style:{height: Math.max(d.n?4:1, d.n/max*100)+'%'}}))); });
+  const first = new Date(days[0].d+'T12:00:00'), last = new Date(days[days.length-1].d+'T12:00:00');
+  const f = dt => dt.toLocaleDateString('en-GB',{day:'numeric', month:'short'});
+  return h('div',{}, h('div',{class:'st-max'}, 'max '+fmtN(max)+' / day'), wrap, h('div',{class:'st-axis'}, h('span',{},f(first)), h('span',{},f(last))));
+}
+async function loadStats(box, code, key){
+  box.innerHTML = '<div class="st-loading"><span class="spin"></span> Loading statistics…</div>';
+  const end = new Date(); end.setMinutes(0,0,0); end.setHours(end.getHours()+1);
+  const start = new Date(end.getTime() - statsRange*864e5); start.setHours(0,0,0,0);
+  const P = {start:start.toISOString(), end:end.toISOString()};
+  let total, hits, refs, locs, sizes, systems;
+  try {
+    [total, hits, refs, locs, sizes, systems] = await Promise.all([
+      gcGet(code,key,'stats/total',P), gcGet(code,key,'stats/hits',{...P, limit:100}),
+      gcGet(code,key,'stats/toprefs',{...P, limit:10}), gcGet(code,key,'stats/locations',{...P, limit:10}),
+      gcGet(code,key,'stats/sizes',{...P, limit:10}), gcGet(code,key,'stats/systems',{...P, limit:10})]);
+  } catch(e){
+    box.innerHTML = '';
+    const why = e.status===401||e.status===403 ? 'The statistics key was not accepted. Check that you copied the whole key and that it has the “Read statistics” permission — then paste it again below.'
+      : 'Could not load the statistics here right now. You can always see them in the full dashboard.';
+    box.append(h('div',{class:'st-err'}, h('p',{}, why), h('a',{class:'btn btn-line btn-sm', href:`https://${code}.goatcounter.com`, target:'_blank', rel:'noopener'}, 'Open full dashboard ', ic('ext'))));
+    return;
+  }
+  const labels = pathLabels();
+  const all = hits.hits||[], pages = all.filter(x=>!x.event), events = all.filter(x=>x.event);
+  const visitors = Math.max(0, (total.total||0) - (total.total_events||0));
+  const projViews = pages.filter(x=>x.path.startsWith('/p/')).reduce((a,x)=>a+(x.count||0),0);
+  const ev = name => (events.find(x=>x.path===name)||{}).count || 0;
+  const kpi = (n,l,s) => h('div',{class:'st-kpi'}, h('b',{}, fmtN(n)), h('span',{}, l), s ? h('small',{}, s) : null);
+  box.innerHTML = '';
+  box.append(
+    h('div',{class:'st-kpis'}, kpi(visitors,'Visitors'), kpi(projViews,'Project views'), kpi(ev('email-click'),'Email clicks'), kpi(ev('cv-download'),'CV downloads')),
+    h('section',{class:'panel st-card'}, h('div',{class:'st-h'}, h('h3',{},'Visitors per day')), dayChart(total.stats)),
+    h('div',{class:'st-grid'},
+      h('section',{class:'panel st-card'}, h('div',{class:'st-h'}, h('h3',{},'Most viewed')),
+        barList(pages.map(x=>({name: labels[x.path] || x.title || x.path, title:x.path, n:x.count||0})).sort((a,b)=>b.n-a.n).slice(0,12), 0, 'No page views yet.')),
+      h('section',{class:'panel st-card'}, h('div',{class:'st-h'}, h('h3',{},'Where visitors come from')),
+        barList((refs.stats||[]).map(x=>({name: x.name || 'Direct / unknown', n:x.count||0})), visitors, 'No referrers yet.')),
+      h('section',{class:'panel st-card'}, h('div',{class:'st-h'}, h('h3',{},'Countries')),
+        barList((locs.stats||[]).map(x=>({name: x.name || 'Unknown', n:x.count||0})), visitors, 'No data yet.')),
+      h('section',{class:'panel st-card'}, h('div',{class:'st-h'}, h('h3',{},'Devices')),
+        barList((sizes.stats||[]).map(x=>({name: x.name || 'Unknown', n:x.count||0})), visitors, 'No data yet.'),
+        h('div',{style:{height:'14px'}}),
+        barList((systems.stats||[]).map(x=>({name: x.name || 'Unknown', n:x.count||0})), visitors, '')),
+      h('section',{class:'panel st-card'}, h('div',{class:'st-h'}, h('h3',{},'Clicks')),
+        barList(events.map(x=>({name: EVENT_NAMES[x.path] || x.title || x.path, n:x.count||0})).sort((a,b)=>b.n-a.n), 0, 'No clicks on email, CV or links yet.'))
+    ),
+    h('p',{class:'st-foot'}, 'Visitors are counted once per visit, without cookies. Your own devices are not counted. ', h('a',{href:`https://${code}.goatcounter.com`, target:'_blank', rel:'noopener'}, 'Open full dashboard ↗'))
+  );
+}
+function viewStats(){
+  const G = DATA.general;
+  if (!G.stats || typeof G.stats!=='object') G.stats = {code:''};
+  const code = (G.stats.code||'').trim().toLowerCase();
+  let key = ''; try { key = localStorage.getItem(STATS_KEY)||'' } catch(e){}
+  let counted = false; try { counted = localStorage.getItem(NOSTATS)==='0' } catch(e){}
+  const out = [h('p',{class:'intro'}, 'Who visits your website — counted without cookies. Your own devices are left out.')];
+  // this device
+  const devTxt = h('span',{}, counted ? 'This device IS counted.' : 'This device is not counted ✓');
+  const devBtn = h('button',{class:'btn btn-line btn-sm', onclick:()=>{ try{ if(counted){ localStorage.setItem(NOSTATS,'1'); localStorage.setItem('skipgc','t') } else { localStorage.setItem(NOSTATS,'0'); localStorage.removeItem('skipgc') } }catch(e){} render(); }}, counted ? 'Stop counting this device' : 'Count this device');
+  out.push(h('div',{class:'st-dev'+(counted?' warn':'')}, h('i',{}), devTxt, h('span',{class:'sp'}), devBtn));
+  out.push(h('p',{class:'hint', style:{margin:'-6px 0 22px'}}, 'Every device and browser where you open this admin is left out automatically. For a phone or browser where you don’t use the admin, open firuzapasha.com/#no-stats once in it.'));
+  if (code && key){
+    const box = h('div',{class:'st-box'});
+    const rng = h('div',{class:'seg st-range'}, [[7,'7 days'],[30,'30 days'],[90,'3 months'],[365,'12 months']].map(([d,l])=>h('button',{type:'button', class: statsRange===d?'on':'', onclick:()=>{ statsRange=d; rng.querySelectorAll('button').forEach(b=>b.classList.toggle('on', b.textContent===l)); loadStats(box, code, key); }}, l)));
+    out.push(rng, box); loadStats(box, code, key);
+  }
+  // setup / settings
+  const keyInp = h('input',{class:'inp', type:'password', placeholder: key ? '•••••••• (saved on this device)' : 'Paste your GoatCounter API key', autocomplete:'off'});
+  const saveKey = h('button',{class:'btn btn-accent btn-sm', onclick:()=>{ const v = keyInp.value.trim(); if(!v) return; try{ localStorage.setItem(STATS_KEY, v) }catch(e){} render(); }}, 'Save key');
+  const clearKey = key ? h('button',{class:'btn btn-ghost btn-sm', onclick:()=>{ try{ localStorage.removeItem(STATS_KEY) }catch(e){} render(); }}, 'Remove key') : null;
+  const steps = h('ol',{class:'st-steps'},
+    h('li',{}, 'Create a free account at ', h('a',{href:'https://www.goatcounter.com/signup', target:'_blank', rel:'noopener'}, 'goatcounter.com/signup'), '. As “code” choose a short name, e.g. ', h('b',{},'firuzapasha'), '.'),
+    h('li',{}, 'Type that code in the box below and press ', h('b',{},'Publish'), '. From then on your website is counted.'),
+    h('li',{}, 'In GoatCounter click your name (top right) → ', h('b',{},'API'), ' → ', h('b',{},'New API key'), '. Tick ', h('b',{},'Read statistics'), ', create it and copy the key.'),
+    h('li',{}, 'Paste the key below and press ', h('b',{},'Save key'), '. It stays only on this device, like your access key.'));
+  out.push(panel(code && key ? 'Statistics settings' : 'Set up statistics', code && key ? 'Your GoatCounter code and key' : 'Takes about 3 minutes, free', [
+    code && key ? null : steps,
+    F({key:'code', label:'GoatCounter code', ph:'e.g. firuzapasha', hint: code ? `Your full dashboard: ${code}.goatcounter.com` : 'Only the short name — without “.goatcounter.com”.'}, G.stats),
+    h('div',{class:'field'}, h('label',{class:'lbl'}, 'API key (read statistics)'), h('div',{class:'st-keyrow'}, keyInp, saveKey, clearKey)),
+  ], !(code && key)));
+  return out;
+}
+
+const NAV = [['projects','Projects','grid'],['home','Home page','home'],['experience','Experience','case'],['profile','Profile & contact','user'],['stats','Statistics','chart']];
 function route(){ const hsh = location.hash.slice(1) || 'projects'; const m = hsh.match(/^project-(\d+)$/); return m ? {view:'project', i:+m[1]} : {view: NAV.some(n=>n[0]===hsh) ? hsh : 'projects'}; }
 function render(){
   if (!DATA) return;
@@ -1146,7 +1299,7 @@ function render(){
     r.view==='project' ? h('a',{class:'icon-btn', href:'#projects', title:'Back'}, ic('back')) : null,
     title, h('span',{class:'sp'}), lang,
     h('a',{class:'btn btn-line btn-sm view-site', href:SITE, target:'_blank', rel:'noopener', title:'View site'}, h('span',{class:'vs-t'},'View site '), ic('ext')));
-  const content = r.view==='projects' ? viewProjects() : r.view==='project' ? viewProject(r.i) : r.view==='home' ? viewHome() : r.view==='experience' ? viewExperience() : viewProfile();
+  const content = r.view==='projects' ? viewProjects() : r.view==='project' ? viewProject(r.i) : r.view==='home' ? viewHome() : r.view==='experience' ? viewExperience() : r.view==='stats' ? viewStats() : viewProfile();
   const side = h('aside',{class:'side'},
     h('div',{class:'brand'}, 'FP', h('i'), h('small',{},'Admin')),
     NAV.map(([k,l,icn])=>h('a',{class:'nav-item'+(sect===k?' on':''), href:'#'+k}, ic(icn), l, k==='projects' ? h('span',{class:'cnt','data-count-projects':''}, DATA.projects.items.length) : null)),
